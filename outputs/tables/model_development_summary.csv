@@ -1,0 +1,13 @@
+Attribute,Value
+Development Population,Train
+Reference Population,OOS
+Training Observations,263029
+Training Defaults,3032
+Default Prevalence (%),1.1527
+Modelling Predictors,1466
+Fitted Classifiers,3
+LightGBM Active Predictors,521
+LightGBM Inactive Predictors,945
+LightGBM Active Predictors (%),35.5389
+Saved Model Validation,PASS
+Predictor Space Validation,PASS

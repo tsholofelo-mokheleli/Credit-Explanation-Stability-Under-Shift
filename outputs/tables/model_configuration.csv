@@ -1,0 +1,22 @@
+Model,Parameter,Value
+Logistic Regression,C,1.0
+Logistic Regression,solver,lbfgs
+Logistic Regression,max_iter,1000
+Logistic Regression,class_weight,balanced
+Logistic Regression,random_state,42
+Random Forest,n_estimators,100
+Random Forest,max_depth,12
+Random Forest,max_features,sqrt
+Random Forest,class_weight,balanced
+Random Forest,random_state,42
+Random Forest,n_jobs,-1
+LightGBM,objective,binary
+LightGBM,n_estimators,150
+LightGBM,learning_rate,0.05
+LightGBM,num_leaves,31
+LightGBM,max_depth,-1
+LightGBM,min_child_samples,20
+LightGBM,scale_pos_weight,85.75098944591029
+LightGBM,random_state,42
+LightGBM,n_jobs,-1
+LightGBM,verbosity,-1

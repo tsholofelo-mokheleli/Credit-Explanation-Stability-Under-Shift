@@ -1,0 +1,7 @@
+Filename,Exists,File Size (MB)
+logistic_regression_frozen.joblib,True,0.036789894104003906
+random_forest_frozen.joblib,True,1.5368070602416992
+lightgbm_frozen.joblib,True,0.21454715728759766
+model_features.json,True,0.03191566467285156
+lightgbm_predictor_spaces.json,True,0.07508182525634766
+model_metadata.json,True,0.0023956298828125

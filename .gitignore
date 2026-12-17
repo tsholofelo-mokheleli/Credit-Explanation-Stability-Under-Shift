@@ -6,9 +6,10 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
-# Trained models
+# Model artefacts
 models/*
 !models/.gitkeep
+!models/*.json
 
 # Python cache
 __pycache__/

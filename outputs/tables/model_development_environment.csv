@@ -1,0 +1,8 @@
+Software,Version
+Python,3.12.10
+pandas,3.0.6
+NumPy,2.5.3
+scikit-learn,1.9.1
+LightGBM,4.7.0
+PyArrow,25.0.1
+Joblib,1.6.0

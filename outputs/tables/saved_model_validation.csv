@@ -1,0 +1,4 @@
+Model,File Exists,Reload Successful,Predictor Count Valid,Predictor Order Valid,Target Classes Valid,Predictions Match,Maximum Prediction Difference
+Logistic Regression,True,True,True,True,True,True,0.0
+Random Forest,True,True,True,True,True,True,3.3306690738754696e-16
+LightGBM,True,True,True,True,True,True,0.0

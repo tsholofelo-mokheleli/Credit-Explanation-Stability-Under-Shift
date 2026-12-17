@@ -1,0 +1,4 @@
+Model,Expected Predictors,Pipeline Predictors,Classifier Predictors,Predictor Order Valid,Target Classes Valid,Fitted
+Logistic Regression,1466,1466,1466,True,True,True
+Random Forest,1466,1466,1466,True,True,True
+LightGBM,1466,1466,1466,True,True,True

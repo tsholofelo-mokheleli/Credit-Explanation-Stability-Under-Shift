@@ -1,0 +1,4 @@
+Model,Filename,File Size (MB)
+Logistic Regression,logistic_regression_frozen.joblib,0.036789894104003906
+Random Forest,random_forest_frozen.joblib,1.5368070602416992
+LightGBM,lightgbm_frozen.joblib,0.21454715728759766

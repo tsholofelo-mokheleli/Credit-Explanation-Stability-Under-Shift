@@ -1,0 +1,15 @@
+Validation Check,Passed,Status
+Expected observation count,True,PASS
+Expected column count,True,PASS
+Column ordering,True,PASS
+Unique column names,True,PASS
+Unique candidate predictors,True,PASS
+Candidate predictor count,True,PASS
+Feature manifest alignment,True,PASS
+Identifier excluded from predictors,True,PASS
+Target excluded from predictors,True,PASS
+Identifier integrity,True,PASS
+Valid binary target,True,PASS
+Expected default count,True,PASS
+Both target classes represented,True,PASS
+Numeric predictor representations,True,PASS

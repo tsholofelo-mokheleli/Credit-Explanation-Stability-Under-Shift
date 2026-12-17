@@ -1,0 +1,4 @@
+Model,Training Observations,Input Predictors,Training Time (Seconds),Training Time (Minutes)
+Logistic Regression,263029,1466,136.73257629999716,2.2788762716666193
+Random Forest,263029,1466,130.452789700008,2.1742131616668
+LightGBM,263029,1466,10.012002200004645,0.16686670333341075

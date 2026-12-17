@@ -1,0 +1,10 @@
+Scope,Issue,Decision,Reason
+"CLoan_to_value, OLoan_to_value",Non-numeric double-asterisk marker,Convert to missing value,Unavailable numeric representation
+"CLoan_to_value, OLoan_to_value",Text-encoded numeric values,Convert to numeric,Consistent numeric representation
+OOU,Additional predictors,Exclude additional columns,Training-defined predictor space
+All populations,Inconsistent data types,Standardise data types,Consistent and memory-efficient representation
+All populations,Missing predictor values,Preserve,Model-specific preprocessing
+All populations,Sparse and constant predictors,Retain,Model-specific activity assessment
+All populations,Unusual numeric values,Retain,Insufficient evidence of invalidity
+OOU,All-zero seller representations,Preserve,Training-defined categorical representation
+All populations,Class imbalance,Preserve,Maintain natural outcome distributions

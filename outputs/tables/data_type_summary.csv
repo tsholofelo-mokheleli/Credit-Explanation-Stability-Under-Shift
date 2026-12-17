@@ -1,0 +1,12 @@
+Dataset,Data Type,Feature Count,Percentage (%)
+Train,Int64,1462,99.5913
+Train,string,3,0.2044
+Train,float64,3,0.2044
+OOS,Int64,1461,99.5232
+OOS,float64,4,0.2725
+OOS,string,3,0.2044
+OOT,Int64,1460,99.455
+OOT,float64,5,0.3406
+OOT,string,3,0.2044
+OOU,float64,1515,99.8682
+OOU,str,2,0.1318

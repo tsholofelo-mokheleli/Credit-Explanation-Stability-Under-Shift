@@ -1,0 +1,7 @@
+Dataset,Feature,Non-missing Count,Numeric Count,Non-numeric Count,Numeric (%),Non-numeric Examples
+Train,CLoan_to_value,263024,259680,3344,98.7286,['**']
+Train,OLoan_to_value,263027,260844,2183,99.17,['**']
+OOS,CLoan_to_value,263509,260083,3426,98.6999,['**']
+OOS,OLoan_to_value,263509,261234,2275,99.1367,['**']
+OOT,CLoan_to_value,420126,417462,2664,99.3659,['**']
+OOT,OLoan_to_value,420130,419708,422,99.8996,['**']

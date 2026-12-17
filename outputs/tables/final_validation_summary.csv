@@ -1,0 +1,20 @@
+Validation Check,Passed,Status
+Observation preservation,True,PASS
+Index preservation,True,PASS
+Expected dataset dimensions,True,PASS
+Predictor availability,True,PASS
+No additional columns,True,PASS
+Column ordering,True,PASS
+Unique column names,True,PASS
+Data type consistency,True,PASS
+Identifier preservation,True,PASS
+Identifier completeness,True,PASS
+Identifier uniqueness,True,PASS
+Target value preservation,True,PASS
+Binary target validity,True,PASS
+Target completeness,True,PASS
+Missing-value preservation,True,PASS
+Numeric predictor representations,True,PASS
+Absence of infinite values,True,PASS
+Binary indicator validity,True,PASS
+Predictor value preservation,True,PASS

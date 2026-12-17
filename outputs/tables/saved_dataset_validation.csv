@@ -1,0 +1,5 @@
+Dataset,Dimensions Match,Columns Match,Data Types Match,Identifiers Match,Targets Match,All Values Match
+Train,True,True,True,True,True,True
+OOS,True,True,True,True,True,True
+OOT,True,True,True,True,True,True
+OOU,True,True,True,True,True,True

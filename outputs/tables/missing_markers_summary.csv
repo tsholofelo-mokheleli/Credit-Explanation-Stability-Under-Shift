@@ -1,0 +1,7 @@
+Dataset,Feature,Marker,Count,Percentage (%)
+Train,CLoan_to_value,'**',3344,1.2713
+Train,OLoan_to_value,'**',2183,0.8299
+OOS,CLoan_to_value,'**',3426,1.3001
+OOS,OLoan_to_value,'**',2275,0.8633
+OOT,CLoan_to_value,'**',2664,0.6341
+OOT,OLoan_to_value,'**',422,0.1004

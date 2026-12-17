@@ -1,0 +1,5 @@
+Dataset,Rows,Defaults,Non-defaults,Default (%),Imbalance Ratio,Prevalence Difference (pp),Prevalence Ratio
+Train,263029,3032,259997,1.1527,85.75,-0.0108,0.9907
+OOS,263513,3066,260447,1.1635,84.95,0.0,1.0
+OOT,420137,5745,414392,1.3674,72.13,0.2039,1.1752
+OOU,526521,26062,500459,4.9499,19.2,3.7863,4.2542

@@ -1,0 +1,5 @@
+Dataset,OEIR = 0,CLoan_to_value > 100,OLoan_to_value > 100,Loan_term > 360
+Train,0,0,0,0
+OOS,0,0,0,0
+OOT,1,0,0,0
+OOU,0,2821,30,1

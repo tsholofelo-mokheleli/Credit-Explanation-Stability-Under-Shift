@@ -1,0 +1,5 @@
+Dataset,Original Defaults,Cleaned Defaults,Original Non-defaults,Cleaned Non-defaults,Missing Targets,Valid Binary Target,Target Values Preserved,Default (%)
+Train,3032,3032,259997,259997,0,True,True,1.1527246045112896
+OOS,3066,3066,260447,260447,0,True,True,1.1635099596604341
+OOT,5745,5745,414392,414392,0,True,True,1.3674111063772054
+OOU,26062,26062,500459,500459,0,True,True,4.949850053464154

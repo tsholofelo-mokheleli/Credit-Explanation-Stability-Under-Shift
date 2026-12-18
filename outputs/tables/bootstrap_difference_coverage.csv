@@ -1,0 +1,19 @@
+Model,Metric,Comparison,Replicates,Unique_Replicates
+Logistic Regression,AUROC,OOS to OOT,1000,1000
+Random Forest,AUROC,OOS to OOT,1000,1000
+LightGBM,AUROC,OOS to OOT,1000,1000
+Logistic Regression,Average Precision,OOS to OOT,1000,1000
+Random Forest,Average Precision,OOS to OOT,1000,1000
+LightGBM,Average Precision,OOS to OOT,1000,1000
+Logistic Regression,AP-to-Prevalence Ratio,OOS to OOT,1000,1000
+Random Forest,AP-to-Prevalence Ratio,OOS to OOT,1000,1000
+LightGBM,AP-to-Prevalence Ratio,OOS to OOT,1000,1000
+Logistic Regression,AUROC,OOS to OOU,1000,1000
+Random Forest,AUROC,OOS to OOU,1000,1000
+LightGBM,AUROC,OOS to OOU,1000,1000
+Logistic Regression,Average Precision,OOS to OOU,1000,1000
+Random Forest,Average Precision,OOS to OOU,1000,1000
+LightGBM,Average Precision,OOS to OOU,1000,1000
+Logistic Regression,AP-to-Prevalence Ratio,OOS to OOU,1000,1000
+Random Forest,AP-to-Prevalence Ratio,OOS to OOU,1000,1000
+LightGBM,AP-to-Prevalence Ratio,OOS to OOU,1000,1000

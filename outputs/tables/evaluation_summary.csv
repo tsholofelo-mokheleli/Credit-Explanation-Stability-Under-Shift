@@ -1,0 +1,25 @@
+Attribute,Value
+Development Population,Train
+Reference Population,OOS
+Evaluation Populations,"OOS, OOT, OOU"
+Frozen Models,3
+Evaluation Observations,1210171
+Evaluation Defaults,34873
+Full Predictor Count,1466
+Numeric Predictor Count,9
+Binary Predictor Count,1457
+Active LightGBM Predictors,521
+Inactive LightGBM Predictors,945
+Population-Level Performance Records,9
+Bootstrap Repetitions per Population,1000
+Bootstrap Performance Records,9000
+Performance Confidence Intervals,27
+Bootstrap Difference Records,18000
+Performance Difference Confidence Intervals,18
+AUROC Differences Below Zero,6
+Predictor-Level PSI Records,2932
+PSI Aggregation Validation,PASS
+Saved Numerical Artefact Validation,PASS
+Explanation Model,LightGBM
+Model Retraining,No
+Evaluation Status,Completed

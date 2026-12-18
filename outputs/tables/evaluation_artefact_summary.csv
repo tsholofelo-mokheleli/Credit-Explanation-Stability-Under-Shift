@@ -1,0 +1,5 @@
+Artefact Type,Artefact_Count,Total_Size_MB,Passed,Failed
+Performance Table,27,2.846428871154785,27,0
+Distribution Shift,21,2.4033803939819336,21,0
+Figure,15,0.40612125396728516,15,0
+Prediction,4,36.62283802032471,4,0

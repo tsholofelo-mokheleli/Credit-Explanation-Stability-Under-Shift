@@ -1,0 +1,7 @@
+Metric,Comparison,CI Interpretation,Model Count
+AP-to-Prevalence Ratio,OOS to OOT,Decrease,3
+AP-to-Prevalence Ratio,OOS to OOU,Decrease,3
+AUROC,OOS to OOT,Decrease,3
+AUROC,OOS to OOU,Decrease,3
+Average Precision,OOS to OOT,Decrease,3
+Average Precision,OOS to OOU,Increase,3

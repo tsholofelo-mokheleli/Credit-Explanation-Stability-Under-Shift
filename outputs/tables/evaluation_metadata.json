@@ -1,0 +1,142 @@
+{
+    "project": "Credit Explanation Stability Under Shift",
+    "notebook": "03_Performance_and_Drift.ipynb",
+    "dataset": "FM12 Red",
+    "identifier": "Loanref",
+    "target": "DFlag",
+    "development_population": "Train",
+    "reference_population": "OOS",
+    "evaluation_populations": [
+        "OOS",
+        "OOT",
+        "OOU"
+    ],
+    "comparison_populations": [
+        "OOT",
+        "OOU"
+    ],
+    "random_state": 42,
+    "model_files": {
+        "Logistic Regression": "logistic_regression_frozen.joblib",
+        "Random Forest": "random_forest_frozen.joblib",
+        "LightGBM": "lightgbm_frozen.joblib"
+    },
+    "model_retraining": false,
+    "prediction_method": "predict_proba",
+    "prediction_calibration": false,
+    "prediction_columns": {
+        "Logistic Regression": "LR_Score",
+        "Random Forest": "RF_Score",
+        "LightGBM": "LGBM_Score"
+    },
+    "prediction_files": {
+        "OOS": "predictions_oos.parquet",
+        "OOT": "predictions_oot.parquet",
+        "OOU": "predictions_oou.parquet"
+    },
+    "performance_metrics": {
+        "primary": "AUROC",
+        "supplementary": [
+            "Average Precision",
+            "AP-to-Prevalence Ratio"
+        ]
+    },
+    "bootstrap_configuration": {
+        "method": "Nonparametric observation-level bootstrap",
+        "repetitions": 1000,
+        "confidence_level": 0.95,
+        "interval_method": "Percentile",
+        "stratified": false,
+        "sampling_with_replacement": true,
+        "paired_across_models_within_population": true,
+        "independent_population_random_streams": true,
+        "conditional_on_fitted_models": true,
+        "multiple_comparison_adjustment": false
+    },
+    "performance_difference_configuration": {
+        "reference_population": "OOS",
+        "difference_definition": "Comparison minus reference",
+        "generalisation_gap": "OOS minus Train",
+        "generalisation_gap_inference": false,
+        "bootstrap_difference_intervals": true,
+        "shared_oos_bootstrap_reference": true
+    },
+    "distribution_shift_configuration": {
+        "method": "Population Stability Index",
+        "reference_population": "OOS",
+        "requested_numeric_bins": 10,
+        "epsilon": 1e-06,
+        "numeric_binning": "Reference-derived quantiles",
+        "low_cardinality_numeric_binning": "Observed categories",
+        "binary_binning": "Natural categories",
+        "missing_category_included": true,
+        "mutually_empty_bins_excluded": true,
+        "epsilon_floor_and_normalisation": true,
+        "moderate_threshold": 0.1,
+        "high_threshold": 0.25,
+        "aggregation_statistics": [
+            "Mean",
+            "Median",
+            "Maximum",
+            "Arithmetic Sum"
+        ],
+        "joint_distribution_measure": false,
+        "causal_attribution": false
+    },
+    "predictor_configuration": {
+        "full_predictor_count": 1466,
+        "numeric_predictor_count": 9,
+        "binary_predictor_count": 1457,
+        "numeric_predictors": [
+            "Credit_Score",
+            "Mortgage_Insurance",
+            "Number_of_units",
+            "CLoan_to_value",
+            "Debt_to_income",
+            "Original_amount",
+            "OLoan_to_value",
+            "OEIR",
+            "Loan_term"
+        ],
+        "active_predictor_count": 521,
+        "inactive_predictor_count": 945,
+        "activity_definition": "LightGBM Split Count > 0",
+        "predictor_type_definition": "Structural predictor type",
+        "predictor_type_correction_applied": true,
+        "evaluation_feature_manifest": "evaluation_feature_manifest.csv"
+    },
+    "explanation_configuration": {
+        "explanation_model": "LightGBM",
+        "explanation_model_file": "lightgbm_frozen.joblib",
+        "predictor_spaces_file": "lightgbm_predictor_spaces.json",
+        "reference_population": "OOS",
+        "explanation_analysis_completed": false
+    },
+    "validation": {
+        "artefact_existence_validation_passed": true,
+        "saved_numerical_validation_passed": true,
+        "psi_aggregation_validation_passed": true,
+        "saved_predictor_classification_validated": true
+    },
+    "limitations": [
+        "Bootstrap intervals assume independent loan observations.",
+        "Bootstrap intervals are conditional on fitted models.",
+        "Confidence intervals are marginal rather than simultaneous.",
+        "Prediction scores are not calibrated probabilities.",
+        "AP-to-prevalence ratio is not prevalence invariant.",
+        "PSI depends on binning and epsilon smoothing.",
+        "PSI measures marginal rather than joint distribution differences.",
+        "Appraisal indicator availability and encoding provenance remain unverified.",
+        "Observed performance differences do not establish causal shift mechanisms."
+    ],
+    "software_versions": {
+        "Python": "3.12.10",
+        "pandas": "3.0.6",
+        "NumPy": "2.5.3",
+        "SciPy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "LightGBM": "4.7.0",
+        "PyArrow": "25.0.1",
+        "Joblib": "1.6.0"
+    }
+}

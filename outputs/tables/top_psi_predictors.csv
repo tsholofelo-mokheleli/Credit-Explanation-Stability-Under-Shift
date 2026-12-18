@@ -1,0 +1,31 @@
+Feature,Predictor Type,Binning Method,Reference Population,Comparison Population,Number of Bins,PSI,PSI Classification,Feature Family,LightGBM Active,LightGBM Split Count
+Full_Appraisal,Binary,Binary,OOS,OOT,3,16.252280541147417,High,Property,False,0
+OEIR,Numeric,Quantile Numeric,OOS,OOT,10,3.0364686796170792,High,Loan,True,207
+Seller_3,Binary,Binary,OOS,OOT,3,0.3633779890316845,High,Seller,True,15
+ACE_Loans,Binary,Binary,OOS,OOT,3,0.26489178436280286,High,Property,False,0
+is_Loan_purpose_noca,Binary,Binary,OOS,OOT,3,0.20826311549740495,Moderate,Loan,True,15
+Debt_to_income,Numeric,Quantile Numeric,OOS,OOT,11,0.14615540870309712,Moderate,Borrower,True,354
+Other_Appraisal,Binary,Binary,OOS,OOT,3,0.14513707099018308,Moderate,Property,False,0
+is_Loan_purpose_purc,Binary,Binary,OOS,OOT,3,0.12956548626198466,Moderate,Loan,True,16
+Seller_8,Binary,Binary,OOS,OOT,3,0.09522225418093418,Low,Seller,True,21
+Seller_15,Binary,Binary,OOS,OOT,3,0.0938671903444987,Low,Seller,False,0
+Seller_9,Binary,Binary,OOS,OOT,3,0.0865039211450091,Low,Seller,False,0
+Seller_41,Binary,Binary,OOS,OOT,3,0.08558435374349882,Low,Seller,False,0
+Seller_22,Binary,Binary,OOS,OOT,3,0.07761310015298696,Low,Seller,False,0
+Seller_48,Binary,Binary,OOS,OOT,3,0.07416789403563724,Low,Seller,False,0
+is_First_time_homeowner,Binary,Binary,OOS,OOT,3,0.07002986821902693,Low,Borrower,True,39
+Full_Appraisal,Binary,Binary,OOS,OOU,3,14.493525330676444,High,Property,False,0
+ACE_Loans,Binary,Binary,OOS,OOU,3,1.0622579332594682,High,Property,False,0
+OEIR,Numeric,Quantile Numeric,OOS,OOU,10,0.587036689459919,High,Loan,True,207
+Seller_3,Binary,Binary,OOS,OOU,3,0.3633779890316845,High,Seller,True,15
+Debt_to_income,Numeric,Quantile Numeric,OOS,OOU,11,0.36125134803025505,High,Borrower,True,354
+Seller_9,Binary,Binary,OOS,OOU,3,0.19473757119571233,Moderate,Seller,False,0
+Seller_17,Binary,Binary,OOS,OOU,3,0.17482443836064382,Moderate,Seller,True,14
+Seller_33,Binary,Binary,OOS,OOU,3,0.13850399900090637,Moderate,Seller,False,0
+Seller_42,Binary,Binary,OOS,OOU,3,0.11862557750637523,Moderate,Seller,True,6
+OLoan_to_value,Numeric,Quantile Numeric,OOS,OOU,10,0.10049447137290386,Moderate,Loan,True,166
+CLoan_to_value,Numeric,Quantile Numeric,OOS,OOU,10,0.09741762082295655,Low,Loan,True,204
+Seller_41,Binary,Binary,OOS,OOU,3,0.09542102134810525,Low,Seller,False,0
+Seller_8,Binary,Binary,OOS,OOU,3,0.09522225418093418,Low,Seller,True,21
+Seller_24,Binary,Binary,OOS,OOU,3,0.09184786762606413,Low,Seller,True,20
+Seller_47,Binary,Binary,OOS,OOU,3,0.0801679375885896,Low,Seller,True,6

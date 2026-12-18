@@ -33,3 +33,7 @@ env/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Observation-level prediction artefacts
+outputs/predictions/*
+!outputs/predictions/.gitkeep

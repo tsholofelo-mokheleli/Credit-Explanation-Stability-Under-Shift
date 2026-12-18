@@ -1,0 +1,11 @@
+Parameter,Value
+Bootstrap Repetitions,1000
+Confidence Level,0.95
+Confidence Interval Method,Percentile
+Sampling Method,Ordinary Non-parametric Bootstrap
+Sampling Unit,Loan Observation
+Sampling With Replacement,True
+Stratified Sampling,False
+Within-population Resampling,Paired
+Between-population Resampling,Independent
+Random State,42

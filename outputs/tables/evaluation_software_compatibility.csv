@@ -1,0 +1,8 @@
+Software,Development Version,Evaluation Version,Version Match
+Python,3.12.10,3.12.10,True
+pandas,3.0.6,3.0.6,True
+NumPy,2.5.3,2.5.3,True
+scikit-learn,1.9.1,1.9.1,True
+LightGBM,4.7.0,4.7.0,True
+PyArrow,25.0.1,25.0.1,True
+Joblib,1.6.0,1.6.0,True

@@ -1,0 +1,68 @@
+Artefact Type,Filename,Exists,File Size (Bytes),File Size (MB),Status
+Performance Table,evaluation_population_summary.csv,True,220,0.000209808349609375,PASS
+Performance Table,prediction_validation.csv,True,1342,0.0012798309326171875,PASS
+Performance Table,prediction_validation_summary.csv,True,114,0.0001087188720703125,PASS
+Performance Table,prediction_timing_summary.csv,True,661,0.0006303787231445312,PASS
+Performance Table,prediction_distribution_summary.csv,True,1650,0.0015735626220703125,PASS
+Performance Table,prediction_artefact_summary.csv,True,284,0.000270843505859375,PASS
+Performance Table,heldout_performance.csv,True,1096,0.00104522705078125,PASS
+Performance Table,overall_performance.csv,True,1421,0.0013551712036132812,PASS
+Performance Table,auroc_comparison.csv,True,297,0.00028324127197265625,PASS
+Performance Table,average_precision_comparison.csv,True,309,0.00029468536376953125,PASS
+Performance Table,ap_to_prevalence_comparison.csv,True,294,0.0002803802490234375,PASS
+Performance Table,bootstrap_metric_validation.csv,True,3544,0.00337982177734375,PASS
+Performance Table,bootstrap_replicates.csv,True,914624,0.87225341796875,PASS
+Performance Table,bootstrap_timing_summary.csv,True,261,0.00024890899658203125,PASS
+Performance Table,performance_confidence_intervals.csv,True,4422,0.0042171478271484375,PASS
+Performance Table,performance_ci_table.csv,True,914,0.0008716583251953125,PASS
+Performance Table,apparent_generalisation_gap.csv,True,1339,0.0012769699096679688,PASS
+Performance Table,auroc_generalisation_gap.csv,True,377,0.00035953521728515625,PASS
+Performance Table,oos_referenced_performance_differences.csv,True,2468,0.002353668212890625,PASS
+Performance Table,bootstrap_performance_differences.csv,True,2035168,1.940887451171875,PASS
+Performance Table,performance_difference_confidence_intervals.csv,True,4692,0.004474639892578125,PASS
+Performance Table,auroc_difference_confidence_intervals.csv,True,1077,0.0010271072387695312,PASS
+Performance Table,ap_difference_confidence_intervals.csv,True,1086,0.0010356903076171875,PASS
+Performance Table,ap_ratio_difference_confidence_intervals.csv,True,1054,0.0010051727294921875,PASS
+Performance Table,performance_difference_ci_table.csv,True,745,0.0007104873657226562,PASS
+Performance Table,performance_change_summary.csv,True,281,0.00026798248291015625,PASS
+Performance Table,consolidated_performance_evaluation.csv,True,4957,0.004727363586425781,PASS
+Distribution Shift,target_prevalence_shift.csv,True,457,0.00043582916259765625,PASS
+Distribution Shift,numeric_distribution_summary.csv,True,3433,0.0032739639282226562,PASS
+Distribution Shift,indicator_distribution_summary.csv,True,352510,0.3361797332763672,PASS
+Distribution Shift,indicator_prevalence_differences.csv,True,338894,0.3231945037841797,PASS
+Distribution Shift,psi_implementation_validation.csv,True,234,0.0002231597900390625,PASS
+Distribution Shift,predictor_psi.csv,True,244775,0.23343563079833984,PASS
+Distribution Shift,psi_bin_details.csv,True,585176,0.5580673217773438,PASS
+Distribution Shift,psi_reference_distributions.json,True,616555,0.5879926681518555,PASS
+Distribution Shift,numeric_predictor_psi.csv,True,512,0.00048828125,PASS
+Distribution Shift,top_psi_predictors.csv,True,2571,0.0024518966674804688,PASS
+Distribution Shift,drift_timing_summary.csv,True,197,0.00018787384033203125,PASS
+Distribution Shift,overall_psi_summary.csv,True,421,0.00040149688720703125,PASS
+Distribution Shift,predictor_type_psi_summary.csv,True,688,0.0006561279296875,PASS
+Distribution Shift,family_psi_summary.csv,True,1616,0.0015411376953125,PASS
+Distribution Shift,predictor_space_psi_summary.csv,True,956,0.000911712646484375,PASS
+Distribution Shift,active_family_psi_summary.csv,True,1598,0.0015239715576171875,PASS
+Distribution Shift,psi_aggregation_validation.csv,True,232,0.00022125244140625,PASS
+Distribution Shift,appraisal_indicator_distributions.csv,True,658,0.0006275177001953125,PASS
+Distribution Shift,consolidated_distribution_shift.csv,True,1445,0.0013780593872070312,PASS
+Distribution Shift,evaluation_feature_manifest.csv,True,366837,0.34984302520751953,PASS
+Distribution Shift,appraisal_indicator_coverage.csv,True,362,0.0003452301025390625,PASS
+Figure,heldout_auroc_comparison.pdf,True,28164,0.026859283447265625,PASS
+Figure,heldout_average_precision_comparison.pdf,True,28793,0.027459144592285156,PASS
+Figure,heldout_ap_to_prevalence_comparison.pdf,True,27462,0.026189804077148438,PASS
+Figure,heldout_auroc_confidence_intervals.pdf,True,30216,0.02881622314453125,PASS
+Figure,heldout_ap_confidence_intervals.pdf,True,30553,0.029137611389160156,PASS
+Figure,heldout_ap_ratio_confidence_intervals.pdf,True,29515,0.02814769744873047,PASS
+Figure,auroc_generalisation_gap.pdf,True,27752,0.02646636962890625,PASS
+Figure,auroc_deterioration_confidence_intervals.pdf,True,29078,0.027730941772460938,PASS
+Figure,ap_difference_confidence_intervals.pdf,True,29128,0.02777862548828125,PASS
+Figure,ap_ratio_difference_confidence_intervals.pdf,True,28984,0.02764129638671875,PASS
+Figure,heldout_default_prevalence.pdf,True,24292,0.023166656494140625,PASS
+Figure,numeric_predictor_psi.pdf,True,29109,0.02776050567626953,PASS
+Figure,top_predictor_psi.pdf,True,30578,0.029161453247070312,PASS
+Figure,feature_family_mean_psi.pdf,True,27746,0.026460647583007812,PASS
+Figure,predictor_space_mean_psi.pdf,True,24479,0.023344993591308594,PASS
+Prediction,predictions_oos.parquet,True,9146471,8.72275447845459,PASS
+Prediction,predictions_oot.parquet,True,13082131,12.476092338562012,PASS
+Prediction,predictions_oou.parquet,True,16171855,15.422682762145996,PASS
+Prediction,prediction_metadata.json,True,1372,0.001308441162109375,PASS

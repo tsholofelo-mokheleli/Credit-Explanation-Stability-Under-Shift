@@ -1,0 +1,24 @@
+Attribute,Value
+Explanation Model,LightGBM
+Development Population,Train
+Reference Population,OOS
+Evaluation Populations,"OOS, OOT, OOU"
+Evaluation Observations,1210171
+Evaluation Defaults,34873
+Boosting Iterations,150
+Full Predictors,1466
+Active Predictors,521
+Inactive Predictors,945
+Numeric Predictors,9
+Binary Predictors,1457
+Feature Families,6
+Explanation Sample Size,2500
+Explanation Repetitions,20
+Model Validation Checks,8
+Population Validation Checks,42
+Model Validation,PASS
+Population Validation,PASS
+Predictor Space Validation,PASS
+Software Compatibility,PASS
+Evaluation Context Validation,PASS
+Model Retraining,No

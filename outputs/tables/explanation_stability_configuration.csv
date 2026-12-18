@@ -1,0 +1,31 @@
+Parameter,Value
+Random State,42
+Parallel Jobs,-1
+Identifier,Loanref
+Target,DFlag
+Development Population,Train
+Reference Population,OOS
+Evaluation Populations,"OOS, OOT, OOU"
+Comparison Populations,"OOT, OOU"
+Explanation Model,LightGBM
+Explanation Implementation,Native LightGBM TreeSHAP
+Explanation Output Scale,Raw Margin
+Global Importance Method,Mean Absolute SHAP
+Sample Size,2500
+Sampling Repetitions,20
+Sampling Method,Simple Random Sampling
+Replacement Within Sample,False
+Outcome Stratification,False
+Predictor Spaces,"Full, Active"
+Rank Correlation Metrics,"Spearman, Kendall Tau-b"
+Rank Tie Method,average
+Top-k Values,"5, 10, 20"
+Top-k Secondary Ordering,Feature Name Ascending
+SHAP Additivity Absolute Tolerance,1e-08
+SHAP Additivity Relative Tolerance,1e-08
+Inactive SHAP Absolute Tolerance,1e-12
+Expected Explanation Samples,60
+Expected Explanation Evaluations,150000
+Expected Within-Reference Comparisons,190
+Model Retraining,False
+Prediction Calibration,False

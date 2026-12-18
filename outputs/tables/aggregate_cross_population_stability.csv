@@ -1,0 +1,5 @@
+Reference Population,Comparison Population,Predictor Space,Predictors,Spearman Correlation,Kendall Tau-b,Top-5 Overlap,Top-5 Reference Boundary Tie,Top-5 Comparison Boundary Tie,Top-10 Overlap,Top-10 Reference Boundary Tie,Top-10 Comparison Boundary Tie,Top-20 Overlap,Top-20 Reference Boundary Tie,Top-20 Comparison Boundary Tie
+OOS,OOT,Full,1466,0.9994082488786025,0.9822779366204476,1.0,False,False,1.0,False,False,0.95,False,False
+OOS,OOT,Active,521,0.9903477465460387,0.9178650524139966,1.0,False,False,1.0,False,False,0.95,False,False
+OOS,OOU,Full,1466,0.999518284040356,0.9843773146120213,1.0,False,False,0.9,False,False,1.0,False,False
+OOS,OOU,Active,521,0.9921425674288205,0.9275948619518677,1.0,False,False,0.9,False,False,1.0,False,False

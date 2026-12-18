@@ -1,0 +1,661 @@
+Population,Repetition,Validation Check,Passed,Status
+OOS,1,Contribution Shape,True,PASS
+OOS,1,Base Value Shape,True,PASS
+OOS,1,Finite Contributions,True,PASS
+OOS,1,Finite Base Values,True,PASS
+OOS,1,Local Additivity,True,PASS
+OOS,1,Prediction Reconstruction,True,PASS
+OOS,1,Pipeline Prediction Consistency,True,PASS
+OOS,1,Saved Prediction Consistency,True,PASS
+OOS,1,Inactive Predictor Contributions,True,PASS
+OOS,1,Base Value Consistency,True,PASS
+OOS,1,Reference Base Value Consistency,True,PASS
+OOS,2,Contribution Shape,True,PASS
+OOS,2,Base Value Shape,True,PASS
+OOS,2,Finite Contributions,True,PASS
+OOS,2,Finite Base Values,True,PASS
+OOS,2,Local Additivity,True,PASS
+OOS,2,Prediction Reconstruction,True,PASS
+OOS,2,Pipeline Prediction Consistency,True,PASS
+OOS,2,Saved Prediction Consistency,True,PASS
+OOS,2,Inactive Predictor Contributions,True,PASS
+OOS,2,Base Value Consistency,True,PASS
+OOS,2,Reference Base Value Consistency,True,PASS
+OOS,3,Contribution Shape,True,PASS
+OOS,3,Base Value Shape,True,PASS
+OOS,3,Finite Contributions,True,PASS
+OOS,3,Finite Base Values,True,PASS
+OOS,3,Local Additivity,True,PASS
+OOS,3,Prediction Reconstruction,True,PASS
+OOS,3,Pipeline Prediction Consistency,True,PASS
+OOS,3,Saved Prediction Consistency,True,PASS
+OOS,3,Inactive Predictor Contributions,True,PASS
+OOS,3,Base Value Consistency,True,PASS
+OOS,3,Reference Base Value Consistency,True,PASS
+OOS,4,Contribution Shape,True,PASS
+OOS,4,Base Value Shape,True,PASS
+OOS,4,Finite Contributions,True,PASS
+OOS,4,Finite Base Values,True,PASS
+OOS,4,Local Additivity,True,PASS
+OOS,4,Prediction Reconstruction,True,PASS
+OOS,4,Pipeline Prediction Consistency,True,PASS
+OOS,4,Saved Prediction Consistency,True,PASS
+OOS,4,Inactive Predictor Contributions,True,PASS
+OOS,4,Base Value Consistency,True,PASS
+OOS,4,Reference Base Value Consistency,True,PASS
+OOS,5,Contribution Shape,True,PASS
+OOS,5,Base Value Shape,True,PASS
+OOS,5,Finite Contributions,True,PASS
+OOS,5,Finite Base Values,True,PASS
+OOS,5,Local Additivity,True,PASS
+OOS,5,Prediction Reconstruction,True,PASS
+OOS,5,Pipeline Prediction Consistency,True,PASS
+OOS,5,Saved Prediction Consistency,True,PASS
+OOS,5,Inactive Predictor Contributions,True,PASS
+OOS,5,Base Value Consistency,True,PASS
+OOS,5,Reference Base Value Consistency,True,PASS
+OOS,6,Contribution Shape,True,PASS
+OOS,6,Base Value Shape,True,PASS
+OOS,6,Finite Contributions,True,PASS
+OOS,6,Finite Base Values,True,PASS
+OOS,6,Local Additivity,True,PASS
+OOS,6,Prediction Reconstruction,True,PASS
+OOS,6,Pipeline Prediction Consistency,True,PASS
+OOS,6,Saved Prediction Consistency,True,PASS
+OOS,6,Inactive Predictor Contributions,True,PASS
+OOS,6,Base Value Consistency,True,PASS
+OOS,6,Reference Base Value Consistency,True,PASS
+OOS,7,Contribution Shape,True,PASS
+OOS,7,Base Value Shape,True,PASS
+OOS,7,Finite Contributions,True,PASS
+OOS,7,Finite Base Values,True,PASS
+OOS,7,Local Additivity,True,PASS
+OOS,7,Prediction Reconstruction,True,PASS
+OOS,7,Pipeline Prediction Consistency,True,PASS
+OOS,7,Saved Prediction Consistency,True,PASS
+OOS,7,Inactive Predictor Contributions,True,PASS
+OOS,7,Base Value Consistency,True,PASS
+OOS,7,Reference Base Value Consistency,True,PASS
+OOS,8,Contribution Shape,True,PASS
+OOS,8,Base Value Shape,True,PASS
+OOS,8,Finite Contributions,True,PASS
+OOS,8,Finite Base Values,True,PASS
+OOS,8,Local Additivity,True,PASS
+OOS,8,Prediction Reconstruction,True,PASS
+OOS,8,Pipeline Prediction Consistency,True,PASS
+OOS,8,Saved Prediction Consistency,True,PASS
+OOS,8,Inactive Predictor Contributions,True,PASS
+OOS,8,Base Value Consistency,True,PASS
+OOS,8,Reference Base Value Consistency,True,PASS
+OOS,9,Contribution Shape,True,PASS
+OOS,9,Base Value Shape,True,PASS
+OOS,9,Finite Contributions,True,PASS
+OOS,9,Finite Base Values,True,PASS
+OOS,9,Local Additivity,True,PASS
+OOS,9,Prediction Reconstruction,True,PASS
+OOS,9,Pipeline Prediction Consistency,True,PASS
+OOS,9,Saved Prediction Consistency,True,PASS
+OOS,9,Inactive Predictor Contributions,True,PASS
+OOS,9,Base Value Consistency,True,PASS
+OOS,9,Reference Base Value Consistency,True,PASS
+OOS,10,Contribution Shape,True,PASS
+OOS,10,Base Value Shape,True,PASS
+OOS,10,Finite Contributions,True,PASS
+OOS,10,Finite Base Values,True,PASS
+OOS,10,Local Additivity,True,PASS
+OOS,10,Prediction Reconstruction,True,PASS
+OOS,10,Pipeline Prediction Consistency,True,PASS
+OOS,10,Saved Prediction Consistency,True,PASS
+OOS,10,Inactive Predictor Contributions,True,PASS
+OOS,10,Base Value Consistency,True,PASS
+OOS,10,Reference Base Value Consistency,True,PASS
+OOS,11,Contribution Shape,True,PASS
+OOS,11,Base Value Shape,True,PASS
+OOS,11,Finite Contributions,True,PASS
+OOS,11,Finite Base Values,True,PASS
+OOS,11,Local Additivity,True,PASS
+OOS,11,Prediction Reconstruction,True,PASS
+OOS,11,Pipeline Prediction Consistency,True,PASS
+OOS,11,Saved Prediction Consistency,True,PASS
+OOS,11,Inactive Predictor Contributions,True,PASS
+OOS,11,Base Value Consistency,True,PASS
+OOS,11,Reference Base Value Consistency,True,PASS
+OOS,12,Contribution Shape,True,PASS
+OOS,12,Base Value Shape,True,PASS
+OOS,12,Finite Contributions,True,PASS
+OOS,12,Finite Base Values,True,PASS
+OOS,12,Local Additivity,True,PASS
+OOS,12,Prediction Reconstruction,True,PASS
+OOS,12,Pipeline Prediction Consistency,True,PASS
+OOS,12,Saved Prediction Consistency,True,PASS
+OOS,12,Inactive Predictor Contributions,True,PASS
+OOS,12,Base Value Consistency,True,PASS
+OOS,12,Reference Base Value Consistency,True,PASS
+OOS,13,Contribution Shape,True,PASS
+OOS,13,Base Value Shape,True,PASS
+OOS,13,Finite Contributions,True,PASS
+OOS,13,Finite Base Values,True,PASS
+OOS,13,Local Additivity,True,PASS
+OOS,13,Prediction Reconstruction,True,PASS
+OOS,13,Pipeline Prediction Consistency,True,PASS
+OOS,13,Saved Prediction Consistency,True,PASS
+OOS,13,Inactive Predictor Contributions,True,PASS
+OOS,13,Base Value Consistency,True,PASS
+OOS,13,Reference Base Value Consistency,True,PASS
+OOS,14,Contribution Shape,True,PASS
+OOS,14,Base Value Shape,True,PASS
+OOS,14,Finite Contributions,True,PASS
+OOS,14,Finite Base Values,True,PASS
+OOS,14,Local Additivity,True,PASS
+OOS,14,Prediction Reconstruction,True,PASS
+OOS,14,Pipeline Prediction Consistency,True,PASS
+OOS,14,Saved Prediction Consistency,True,PASS
+OOS,14,Inactive Predictor Contributions,True,PASS
+OOS,14,Base Value Consistency,True,PASS
+OOS,14,Reference Base Value Consistency,True,PASS
+OOS,15,Contribution Shape,True,PASS
+OOS,15,Base Value Shape,True,PASS
+OOS,15,Finite Contributions,True,PASS
+OOS,15,Finite Base Values,True,PASS
+OOS,15,Local Additivity,True,PASS
+OOS,15,Prediction Reconstruction,True,PASS
+OOS,15,Pipeline Prediction Consistency,True,PASS
+OOS,15,Saved Prediction Consistency,True,PASS
+OOS,15,Inactive Predictor Contributions,True,PASS
+OOS,15,Base Value Consistency,True,PASS
+OOS,15,Reference Base Value Consistency,True,PASS
+OOS,16,Contribution Shape,True,PASS
+OOS,16,Base Value Shape,True,PASS
+OOS,16,Finite Contributions,True,PASS
+OOS,16,Finite Base Values,True,PASS
+OOS,16,Local Additivity,True,PASS
+OOS,16,Prediction Reconstruction,True,PASS
+OOS,16,Pipeline Prediction Consistency,True,PASS
+OOS,16,Saved Prediction Consistency,True,PASS
+OOS,16,Inactive Predictor Contributions,True,PASS
+OOS,16,Base Value Consistency,True,PASS
+OOS,16,Reference Base Value Consistency,True,PASS
+OOS,17,Contribution Shape,True,PASS
+OOS,17,Base Value Shape,True,PASS
+OOS,17,Finite Contributions,True,PASS
+OOS,17,Finite Base Values,True,PASS
+OOS,17,Local Additivity,True,PASS
+OOS,17,Prediction Reconstruction,True,PASS
+OOS,17,Pipeline Prediction Consistency,True,PASS
+OOS,17,Saved Prediction Consistency,True,PASS
+OOS,17,Inactive Predictor Contributions,True,PASS
+OOS,17,Base Value Consistency,True,PASS
+OOS,17,Reference Base Value Consistency,True,PASS
+OOS,18,Contribution Shape,True,PASS
+OOS,18,Base Value Shape,True,PASS
+OOS,18,Finite Contributions,True,PASS
+OOS,18,Finite Base Values,True,PASS
+OOS,18,Local Additivity,True,PASS
+OOS,18,Prediction Reconstruction,True,PASS
+OOS,18,Pipeline Prediction Consistency,True,PASS
+OOS,18,Saved Prediction Consistency,True,PASS
+OOS,18,Inactive Predictor Contributions,True,PASS
+OOS,18,Base Value Consistency,True,PASS
+OOS,18,Reference Base Value Consistency,True,PASS
+OOS,19,Contribution Shape,True,PASS
+OOS,19,Base Value Shape,True,PASS
+OOS,19,Finite Contributions,True,PASS
+OOS,19,Finite Base Values,True,PASS
+OOS,19,Local Additivity,True,PASS
+OOS,19,Prediction Reconstruction,True,PASS
+OOS,19,Pipeline Prediction Consistency,True,PASS
+OOS,19,Saved Prediction Consistency,True,PASS
+OOS,19,Inactive Predictor Contributions,True,PASS
+OOS,19,Base Value Consistency,True,PASS
+OOS,19,Reference Base Value Consistency,True,PASS
+OOS,20,Contribution Shape,True,PASS
+OOS,20,Base Value Shape,True,PASS
+OOS,20,Finite Contributions,True,PASS
+OOS,20,Finite Base Values,True,PASS
+OOS,20,Local Additivity,True,PASS
+OOS,20,Prediction Reconstruction,True,PASS
+OOS,20,Pipeline Prediction Consistency,True,PASS
+OOS,20,Saved Prediction Consistency,True,PASS
+OOS,20,Inactive Predictor Contributions,True,PASS
+OOS,20,Base Value Consistency,True,PASS
+OOS,20,Reference Base Value Consistency,True,PASS
+OOT,1,Contribution Shape,True,PASS
+OOT,1,Base Value Shape,True,PASS
+OOT,1,Finite Contributions,True,PASS
+OOT,1,Finite Base Values,True,PASS
+OOT,1,Local Additivity,True,PASS
+OOT,1,Prediction Reconstruction,True,PASS
+OOT,1,Pipeline Prediction Consistency,True,PASS
+OOT,1,Saved Prediction Consistency,True,PASS
+OOT,1,Inactive Predictor Contributions,True,PASS
+OOT,1,Base Value Consistency,True,PASS
+OOT,1,Reference Base Value Consistency,True,PASS
+OOT,2,Contribution Shape,True,PASS
+OOT,2,Base Value Shape,True,PASS
+OOT,2,Finite Contributions,True,PASS
+OOT,2,Finite Base Values,True,PASS
+OOT,2,Local Additivity,True,PASS
+OOT,2,Prediction Reconstruction,True,PASS
+OOT,2,Pipeline Prediction Consistency,True,PASS
+OOT,2,Saved Prediction Consistency,True,PASS
+OOT,2,Inactive Predictor Contributions,True,PASS
+OOT,2,Base Value Consistency,True,PASS
+OOT,2,Reference Base Value Consistency,True,PASS
+OOT,3,Contribution Shape,True,PASS
+OOT,3,Base Value Shape,True,PASS
+OOT,3,Finite Contributions,True,PASS
+OOT,3,Finite Base Values,True,PASS
+OOT,3,Local Additivity,True,PASS
+OOT,3,Prediction Reconstruction,True,PASS
+OOT,3,Pipeline Prediction Consistency,True,PASS
+OOT,3,Saved Prediction Consistency,True,PASS
+OOT,3,Inactive Predictor Contributions,True,PASS
+OOT,3,Base Value Consistency,True,PASS
+OOT,3,Reference Base Value Consistency,True,PASS
+OOT,4,Contribution Shape,True,PASS
+OOT,4,Base Value Shape,True,PASS
+OOT,4,Finite Contributions,True,PASS
+OOT,4,Finite Base Values,True,PASS
+OOT,4,Local Additivity,True,PASS
+OOT,4,Prediction Reconstruction,True,PASS
+OOT,4,Pipeline Prediction Consistency,True,PASS
+OOT,4,Saved Prediction Consistency,True,PASS
+OOT,4,Inactive Predictor Contributions,True,PASS
+OOT,4,Base Value Consistency,True,PASS
+OOT,4,Reference Base Value Consistency,True,PASS
+OOT,5,Contribution Shape,True,PASS
+OOT,5,Base Value Shape,True,PASS
+OOT,5,Finite Contributions,True,PASS
+OOT,5,Finite Base Values,True,PASS
+OOT,5,Local Additivity,True,PASS
+OOT,5,Prediction Reconstruction,True,PASS
+OOT,5,Pipeline Prediction Consistency,True,PASS
+OOT,5,Saved Prediction Consistency,True,PASS
+OOT,5,Inactive Predictor Contributions,True,PASS
+OOT,5,Base Value Consistency,True,PASS
+OOT,5,Reference Base Value Consistency,True,PASS
+OOT,6,Contribution Shape,True,PASS
+OOT,6,Base Value Shape,True,PASS
+OOT,6,Finite Contributions,True,PASS
+OOT,6,Finite Base Values,True,PASS
+OOT,6,Local Additivity,True,PASS
+OOT,6,Prediction Reconstruction,True,PASS
+OOT,6,Pipeline Prediction Consistency,True,PASS
+OOT,6,Saved Prediction Consistency,True,PASS
+OOT,6,Inactive Predictor Contributions,True,PASS
+OOT,6,Base Value Consistency,True,PASS
+OOT,6,Reference Base Value Consistency,True,PASS
+OOT,7,Contribution Shape,True,PASS
+OOT,7,Base Value Shape,True,PASS
+OOT,7,Finite Contributions,True,PASS
+OOT,7,Finite Base Values,True,PASS
+OOT,7,Local Additivity,True,PASS
+OOT,7,Prediction Reconstruction,True,PASS
+OOT,7,Pipeline Prediction Consistency,True,PASS
+OOT,7,Saved Prediction Consistency,True,PASS
+OOT,7,Inactive Predictor Contributions,True,PASS
+OOT,7,Base Value Consistency,True,PASS
+OOT,7,Reference Base Value Consistency,True,PASS
+OOT,8,Contribution Shape,True,PASS
+OOT,8,Base Value Shape,True,PASS
+OOT,8,Finite Contributions,True,PASS
+OOT,8,Finite Base Values,True,PASS
+OOT,8,Local Additivity,True,PASS
+OOT,8,Prediction Reconstruction,True,PASS
+OOT,8,Pipeline Prediction Consistency,True,PASS
+OOT,8,Saved Prediction Consistency,True,PASS
+OOT,8,Inactive Predictor Contributions,True,PASS
+OOT,8,Base Value Consistency,True,PASS
+OOT,8,Reference Base Value Consistency,True,PASS
+OOT,9,Contribution Shape,True,PASS
+OOT,9,Base Value Shape,True,PASS
+OOT,9,Finite Contributions,True,PASS
+OOT,9,Finite Base Values,True,PASS
+OOT,9,Local Additivity,True,PASS
+OOT,9,Prediction Reconstruction,True,PASS
+OOT,9,Pipeline Prediction Consistency,True,PASS
+OOT,9,Saved Prediction Consistency,True,PASS
+OOT,9,Inactive Predictor Contributions,True,PASS
+OOT,9,Base Value Consistency,True,PASS
+OOT,9,Reference Base Value Consistency,True,PASS
+OOT,10,Contribution Shape,True,PASS
+OOT,10,Base Value Shape,True,PASS
+OOT,10,Finite Contributions,True,PASS
+OOT,10,Finite Base Values,True,PASS
+OOT,10,Local Additivity,True,PASS
+OOT,10,Prediction Reconstruction,True,PASS
+OOT,10,Pipeline Prediction Consistency,True,PASS
+OOT,10,Saved Prediction Consistency,True,PASS
+OOT,10,Inactive Predictor Contributions,True,PASS
+OOT,10,Base Value Consistency,True,PASS
+OOT,10,Reference Base Value Consistency,True,PASS
+OOT,11,Contribution Shape,True,PASS
+OOT,11,Base Value Shape,True,PASS
+OOT,11,Finite Contributions,True,PASS
+OOT,11,Finite Base Values,True,PASS
+OOT,11,Local Additivity,True,PASS
+OOT,11,Prediction Reconstruction,True,PASS
+OOT,11,Pipeline Prediction Consistency,True,PASS
+OOT,11,Saved Prediction Consistency,True,PASS
+OOT,11,Inactive Predictor Contributions,True,PASS
+OOT,11,Base Value Consistency,True,PASS
+OOT,11,Reference Base Value Consistency,True,PASS
+OOT,12,Contribution Shape,True,PASS
+OOT,12,Base Value Shape,True,PASS
+OOT,12,Finite Contributions,True,PASS
+OOT,12,Finite Base Values,True,PASS
+OOT,12,Local Additivity,True,PASS
+OOT,12,Prediction Reconstruction,True,PASS
+OOT,12,Pipeline Prediction Consistency,True,PASS
+OOT,12,Saved Prediction Consistency,True,PASS
+OOT,12,Inactive Predictor Contributions,True,PASS
+OOT,12,Base Value Consistency,True,PASS
+OOT,12,Reference Base Value Consistency,True,PASS
+OOT,13,Contribution Shape,True,PASS
+OOT,13,Base Value Shape,True,PASS
+OOT,13,Finite Contributions,True,PASS
+OOT,13,Finite Base Values,True,PASS
+OOT,13,Local Additivity,True,PASS
+OOT,13,Prediction Reconstruction,True,PASS
+OOT,13,Pipeline Prediction Consistency,True,PASS
+OOT,13,Saved Prediction Consistency,True,PASS
+OOT,13,Inactive Predictor Contributions,True,PASS
+OOT,13,Base Value Consistency,True,PASS
+OOT,13,Reference Base Value Consistency,True,PASS
+OOT,14,Contribution Shape,True,PASS
+OOT,14,Base Value Shape,True,PASS
+OOT,14,Finite Contributions,True,PASS
+OOT,14,Finite Base Values,True,PASS
+OOT,14,Local Additivity,True,PASS
+OOT,14,Prediction Reconstruction,True,PASS
+OOT,14,Pipeline Prediction Consistency,True,PASS
+OOT,14,Saved Prediction Consistency,True,PASS
+OOT,14,Inactive Predictor Contributions,True,PASS
+OOT,14,Base Value Consistency,True,PASS
+OOT,14,Reference Base Value Consistency,True,PASS
+OOT,15,Contribution Shape,True,PASS
+OOT,15,Base Value Shape,True,PASS
+OOT,15,Finite Contributions,True,PASS
+OOT,15,Finite Base Values,True,PASS
+OOT,15,Local Additivity,True,PASS
+OOT,15,Prediction Reconstruction,True,PASS
+OOT,15,Pipeline Prediction Consistency,True,PASS
+OOT,15,Saved Prediction Consistency,True,PASS
+OOT,15,Inactive Predictor Contributions,True,PASS
+OOT,15,Base Value Consistency,True,PASS
+OOT,15,Reference Base Value Consistency,True,PASS
+OOT,16,Contribution Shape,True,PASS
+OOT,16,Base Value Shape,True,PASS
+OOT,16,Finite Contributions,True,PASS
+OOT,16,Finite Base Values,True,PASS
+OOT,16,Local Additivity,True,PASS
+OOT,16,Prediction Reconstruction,True,PASS
+OOT,16,Pipeline Prediction Consistency,True,PASS
+OOT,16,Saved Prediction Consistency,True,PASS
+OOT,16,Inactive Predictor Contributions,True,PASS
+OOT,16,Base Value Consistency,True,PASS
+OOT,16,Reference Base Value Consistency,True,PASS
+OOT,17,Contribution Shape,True,PASS
+OOT,17,Base Value Shape,True,PASS
+OOT,17,Finite Contributions,True,PASS
+OOT,17,Finite Base Values,True,PASS
+OOT,17,Local Additivity,True,PASS
+OOT,17,Prediction Reconstruction,True,PASS
+OOT,17,Pipeline Prediction Consistency,True,PASS
+OOT,17,Saved Prediction Consistency,True,PASS
+OOT,17,Inactive Predictor Contributions,True,PASS
+OOT,17,Base Value Consistency,True,PASS
+OOT,17,Reference Base Value Consistency,True,PASS
+OOT,18,Contribution Shape,True,PASS
+OOT,18,Base Value Shape,True,PASS
+OOT,18,Finite Contributions,True,PASS
+OOT,18,Finite Base Values,True,PASS
+OOT,18,Local Additivity,True,PASS
+OOT,18,Prediction Reconstruction,True,PASS
+OOT,18,Pipeline Prediction Consistency,True,PASS
+OOT,18,Saved Prediction Consistency,True,PASS
+OOT,18,Inactive Predictor Contributions,True,PASS
+OOT,18,Base Value Consistency,True,PASS
+OOT,18,Reference Base Value Consistency,True,PASS
+OOT,19,Contribution Shape,True,PASS
+OOT,19,Base Value Shape,True,PASS
+OOT,19,Finite Contributions,True,PASS
+OOT,19,Finite Base Values,True,PASS
+OOT,19,Local Additivity,True,PASS
+OOT,19,Prediction Reconstruction,True,PASS
+OOT,19,Pipeline Prediction Consistency,True,PASS
+OOT,19,Saved Prediction Consistency,True,PASS
+OOT,19,Inactive Predictor Contributions,True,PASS
+OOT,19,Base Value Consistency,True,PASS
+OOT,19,Reference Base Value Consistency,True,PASS
+OOT,20,Contribution Shape,True,PASS
+OOT,20,Base Value Shape,True,PASS
+OOT,20,Finite Contributions,True,PASS
+OOT,20,Finite Base Values,True,PASS
+OOT,20,Local Additivity,True,PASS
+OOT,20,Prediction Reconstruction,True,PASS
+OOT,20,Pipeline Prediction Consistency,True,PASS
+OOT,20,Saved Prediction Consistency,True,PASS
+OOT,20,Inactive Predictor Contributions,True,PASS
+OOT,20,Base Value Consistency,True,PASS
+OOT,20,Reference Base Value Consistency,True,PASS
+OOU,1,Contribution Shape,True,PASS
+OOU,1,Base Value Shape,True,PASS
+OOU,1,Finite Contributions,True,PASS
+OOU,1,Finite Base Values,True,PASS
+OOU,1,Local Additivity,True,PASS
+OOU,1,Prediction Reconstruction,True,PASS
+OOU,1,Pipeline Prediction Consistency,True,PASS
+OOU,1,Saved Prediction Consistency,True,PASS
+OOU,1,Inactive Predictor Contributions,True,PASS
+OOU,1,Base Value Consistency,True,PASS
+OOU,1,Reference Base Value Consistency,True,PASS
+OOU,2,Contribution Shape,True,PASS
+OOU,2,Base Value Shape,True,PASS
+OOU,2,Finite Contributions,True,PASS
+OOU,2,Finite Base Values,True,PASS
+OOU,2,Local Additivity,True,PASS
+OOU,2,Prediction Reconstruction,True,PASS
+OOU,2,Pipeline Prediction Consistency,True,PASS
+OOU,2,Saved Prediction Consistency,True,PASS
+OOU,2,Inactive Predictor Contributions,True,PASS
+OOU,2,Base Value Consistency,True,PASS
+OOU,2,Reference Base Value Consistency,True,PASS
+OOU,3,Contribution Shape,True,PASS
+OOU,3,Base Value Shape,True,PASS
+OOU,3,Finite Contributions,True,PASS
+OOU,3,Finite Base Values,True,PASS
+OOU,3,Local Additivity,True,PASS
+OOU,3,Prediction Reconstruction,True,PASS
+OOU,3,Pipeline Prediction Consistency,True,PASS
+OOU,3,Saved Prediction Consistency,True,PASS
+OOU,3,Inactive Predictor Contributions,True,PASS
+OOU,3,Base Value Consistency,True,PASS
+OOU,3,Reference Base Value Consistency,True,PASS
+OOU,4,Contribution Shape,True,PASS
+OOU,4,Base Value Shape,True,PASS
+OOU,4,Finite Contributions,True,PASS
+OOU,4,Finite Base Values,True,PASS
+OOU,4,Local Additivity,True,PASS
+OOU,4,Prediction Reconstruction,True,PASS
+OOU,4,Pipeline Prediction Consistency,True,PASS
+OOU,4,Saved Prediction Consistency,True,PASS
+OOU,4,Inactive Predictor Contributions,True,PASS
+OOU,4,Base Value Consistency,True,PASS
+OOU,4,Reference Base Value Consistency,True,PASS
+OOU,5,Contribution Shape,True,PASS
+OOU,5,Base Value Shape,True,PASS
+OOU,5,Finite Contributions,True,PASS
+OOU,5,Finite Base Values,True,PASS
+OOU,5,Local Additivity,True,PASS
+OOU,5,Prediction Reconstruction,True,PASS
+OOU,5,Pipeline Prediction Consistency,True,PASS
+OOU,5,Saved Prediction Consistency,True,PASS
+OOU,5,Inactive Predictor Contributions,True,PASS
+OOU,5,Base Value Consistency,True,PASS
+OOU,5,Reference Base Value Consistency,True,PASS
+OOU,6,Contribution Shape,True,PASS
+OOU,6,Base Value Shape,True,PASS
+OOU,6,Finite Contributions,True,PASS
+OOU,6,Finite Base Values,True,PASS
+OOU,6,Local Additivity,True,PASS
+OOU,6,Prediction Reconstruction,True,PASS
+OOU,6,Pipeline Prediction Consistency,True,PASS
+OOU,6,Saved Prediction Consistency,True,PASS
+OOU,6,Inactive Predictor Contributions,True,PASS
+OOU,6,Base Value Consistency,True,PASS
+OOU,6,Reference Base Value Consistency,True,PASS
+OOU,7,Contribution Shape,True,PASS
+OOU,7,Base Value Shape,True,PASS
+OOU,7,Finite Contributions,True,PASS
+OOU,7,Finite Base Values,True,PASS
+OOU,7,Local Additivity,True,PASS
+OOU,7,Prediction Reconstruction,True,PASS
+OOU,7,Pipeline Prediction Consistency,True,PASS
+OOU,7,Saved Prediction Consistency,True,PASS
+OOU,7,Inactive Predictor Contributions,True,PASS
+OOU,7,Base Value Consistency,True,PASS
+OOU,7,Reference Base Value Consistency,True,PASS
+OOU,8,Contribution Shape,True,PASS
+OOU,8,Base Value Shape,True,PASS
+OOU,8,Finite Contributions,True,PASS
+OOU,8,Finite Base Values,True,PASS
+OOU,8,Local Additivity,True,PASS
+OOU,8,Prediction Reconstruction,True,PASS
+OOU,8,Pipeline Prediction Consistency,True,PASS
+OOU,8,Saved Prediction Consistency,True,PASS
+OOU,8,Inactive Predictor Contributions,True,PASS
+OOU,8,Base Value Consistency,True,PASS
+OOU,8,Reference Base Value Consistency,True,PASS
+OOU,9,Contribution Shape,True,PASS
+OOU,9,Base Value Shape,True,PASS
+OOU,9,Finite Contributions,True,PASS
+OOU,9,Finite Base Values,True,PASS
+OOU,9,Local Additivity,True,PASS
+OOU,9,Prediction Reconstruction,True,PASS
+OOU,9,Pipeline Prediction Consistency,True,PASS
+OOU,9,Saved Prediction Consistency,True,PASS
+OOU,9,Inactive Predictor Contributions,True,PASS
+OOU,9,Base Value Consistency,True,PASS
+OOU,9,Reference Base Value Consistency,True,PASS
+OOU,10,Contribution Shape,True,PASS
+OOU,10,Base Value Shape,True,PASS
+OOU,10,Finite Contributions,True,PASS
+OOU,10,Finite Base Values,True,PASS
+OOU,10,Local Additivity,True,PASS
+OOU,10,Prediction Reconstruction,True,PASS
+OOU,10,Pipeline Prediction Consistency,True,PASS
+OOU,10,Saved Prediction Consistency,True,PASS
+OOU,10,Inactive Predictor Contributions,True,PASS
+OOU,10,Base Value Consistency,True,PASS
+OOU,10,Reference Base Value Consistency,True,PASS
+OOU,11,Contribution Shape,True,PASS
+OOU,11,Base Value Shape,True,PASS
+OOU,11,Finite Contributions,True,PASS
+OOU,11,Finite Base Values,True,PASS
+OOU,11,Local Additivity,True,PASS
+OOU,11,Prediction Reconstruction,True,PASS
+OOU,11,Pipeline Prediction Consistency,True,PASS
+OOU,11,Saved Prediction Consistency,True,PASS
+OOU,11,Inactive Predictor Contributions,True,PASS
+OOU,11,Base Value Consistency,True,PASS
+OOU,11,Reference Base Value Consistency,True,PASS
+OOU,12,Contribution Shape,True,PASS
+OOU,12,Base Value Shape,True,PASS
+OOU,12,Finite Contributions,True,PASS
+OOU,12,Finite Base Values,True,PASS
+OOU,12,Local Additivity,True,PASS
+OOU,12,Prediction Reconstruction,True,PASS
+OOU,12,Pipeline Prediction Consistency,True,PASS
+OOU,12,Saved Prediction Consistency,True,PASS
+OOU,12,Inactive Predictor Contributions,True,PASS
+OOU,12,Base Value Consistency,True,PASS
+OOU,12,Reference Base Value Consistency,True,PASS
+OOU,13,Contribution Shape,True,PASS
+OOU,13,Base Value Shape,True,PASS
+OOU,13,Finite Contributions,True,PASS
+OOU,13,Finite Base Values,True,PASS
+OOU,13,Local Additivity,True,PASS
+OOU,13,Prediction Reconstruction,True,PASS
+OOU,13,Pipeline Prediction Consistency,True,PASS
+OOU,13,Saved Prediction Consistency,True,PASS
+OOU,13,Inactive Predictor Contributions,True,PASS
+OOU,13,Base Value Consistency,True,PASS
+OOU,13,Reference Base Value Consistency,True,PASS
+OOU,14,Contribution Shape,True,PASS
+OOU,14,Base Value Shape,True,PASS
+OOU,14,Finite Contributions,True,PASS
+OOU,14,Finite Base Values,True,PASS
+OOU,14,Local Additivity,True,PASS
+OOU,14,Prediction Reconstruction,True,PASS
+OOU,14,Pipeline Prediction Consistency,True,PASS
+OOU,14,Saved Prediction Consistency,True,PASS
+OOU,14,Inactive Predictor Contributions,True,PASS
+OOU,14,Base Value Consistency,True,PASS
+OOU,14,Reference Base Value Consistency,True,PASS
+OOU,15,Contribution Shape,True,PASS
+OOU,15,Base Value Shape,True,PASS
+OOU,15,Finite Contributions,True,PASS
+OOU,15,Finite Base Values,True,PASS
+OOU,15,Local Additivity,True,PASS
+OOU,15,Prediction Reconstruction,True,PASS
+OOU,15,Pipeline Prediction Consistency,True,PASS
+OOU,15,Saved Prediction Consistency,True,PASS
+OOU,15,Inactive Predictor Contributions,True,PASS
+OOU,15,Base Value Consistency,True,PASS
+OOU,15,Reference Base Value Consistency,True,PASS
+OOU,16,Contribution Shape,True,PASS
+OOU,16,Base Value Shape,True,PASS
+OOU,16,Finite Contributions,True,PASS
+OOU,16,Finite Base Values,True,PASS
+OOU,16,Local Additivity,True,PASS
+OOU,16,Prediction Reconstruction,True,PASS
+OOU,16,Pipeline Prediction Consistency,True,PASS
+OOU,16,Saved Prediction Consistency,True,PASS
+OOU,16,Inactive Predictor Contributions,True,PASS
+OOU,16,Base Value Consistency,True,PASS
+OOU,16,Reference Base Value Consistency,True,PASS
+OOU,17,Contribution Shape,True,PASS
+OOU,17,Base Value Shape,True,PASS
+OOU,17,Finite Contributions,True,PASS
+OOU,17,Finite Base Values,True,PASS
+OOU,17,Local Additivity,True,PASS
+OOU,17,Prediction Reconstruction,True,PASS
+OOU,17,Pipeline Prediction Consistency,True,PASS
+OOU,17,Saved Prediction Consistency,True,PASS
+OOU,17,Inactive Predictor Contributions,True,PASS
+OOU,17,Base Value Consistency,True,PASS
+OOU,17,Reference Base Value Consistency,True,PASS
+OOU,18,Contribution Shape,True,PASS
+OOU,18,Base Value Shape,True,PASS
+OOU,18,Finite Contributions,True,PASS
+OOU,18,Finite Base Values,True,PASS
+OOU,18,Local Additivity,True,PASS
+OOU,18,Prediction Reconstruction,True,PASS
+OOU,18,Pipeline Prediction Consistency,True,PASS
+OOU,18,Saved Prediction Consistency,True,PASS
+OOU,18,Inactive Predictor Contributions,True,PASS
+OOU,18,Base Value Consistency,True,PASS
+OOU,18,Reference Base Value Consistency,True,PASS
+OOU,19,Contribution Shape,True,PASS
+OOU,19,Base Value Shape,True,PASS
+OOU,19,Finite Contributions,True,PASS
+OOU,19,Finite Base Values,True,PASS
+OOU,19,Local Additivity,True,PASS
+OOU,19,Prediction Reconstruction,True,PASS
+OOU,19,Pipeline Prediction Consistency,True,PASS
+OOU,19,Saved Prediction Consistency,True,PASS
+OOU,19,Inactive Predictor Contributions,True,PASS
+OOU,19,Base Value Consistency,True,PASS
+OOU,19,Reference Base Value Consistency,True,PASS
+OOU,20,Contribution Shape,True,PASS
+OOU,20,Base Value Shape,True,PASS
+OOU,20,Finite Contributions,True,PASS
+OOU,20,Finite Base Values,True,PASS
+OOU,20,Local Additivity,True,PASS
+OOU,20,Prediction Reconstruction,True,PASS
+OOU,20,Pipeline Prediction Consistency,True,PASS
+OOU,20,Saved Prediction Consistency,True,PASS
+OOU,20,Inactive Predictor Contributions,True,PASS
+OOU,20,Base Value Consistency,True,PASS
+OOU,20,Reference Base Value Consistency,True,PASS

@@ -1,0 +1,4 @@
+Population,Repetitions,Mean_Exact_Zero_Predictors,Minimum_Exact_Zero_Predictors,Maximum_Exact_Zero_Predictors,Mean_Active_Exact_Zero_Predictors,Minimum_Active_Exact_Zero_Predictors,Maximum_Active_Exact_Zero_Predictors,Mean_Active_Near_Zero_Predictors,Minimum_Inactive_Exact_Zero_Predictors,Maximum_Inactive_Importance,Mean Full Zero Importance (%),Mean Active Zero Importance (%)
+OOS,20,945.0,945,945,0.0,0,0,0.0,945,0.0,64.46111869031378,0.0
+OOT,20,945.0,945,945,0.0,0,0,0.0,945,0.0,64.46111869031378,0.0
+OOU,20,945.0,945,945,0.0,0,0,0.0,945,0.0,64.46111869031378,0.0

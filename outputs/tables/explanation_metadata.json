@@ -1,0 +1,124 @@
+{
+    "notebook": "04_SHAP_Stability.ipynb",
+    "experiment_status": "Completed",
+    "model": {
+        "name": "LightGBM",
+        "development_population": "Train",
+        "reference_population": "OOS",
+        "evaluation_populations": [
+            "OOS",
+            "OOT",
+            "OOU"
+        ],
+        "model_retrained": false,
+        "boosting_iterations": 150
+    },
+    "explanation_method": {
+        "method": "TreeSHAP",
+        "implementation": "LightGBM native pred_contrib",
+        "feature_perturbation": "Tree path dependent",
+        "external_background_dataset": false,
+        "output_scale": "Raw Margin",
+        "global_importance": "Mean Absolute SHAP",
+        "rank_tie_method": "average",
+        "top_k_tie_breaking": "Feature name ascending"
+    },
+    "predictor_spaces": {
+        "full_predictors": 1466,
+        "active_predictors": 521,
+        "inactive_predictors": 945,
+        "active_definition": "LightGBM split count greater than zero",
+        "inactive_definition": "LightGBM split count equal to zero",
+        "inactive_percentage": 64.46111869031378
+    },
+    "sampling": {
+        "method": "Simple random sampling without replacement",
+        "stratified": false,
+        "independent_repetition_random_streams": true,
+        "sample_size": 2500,
+        "repetitions_per_population": 20,
+        "random_state": 42,
+        "total_explanation_samples": 60,
+        "total_explanation_evaluations": 150000,
+        "unique_explained_observations": 140706
+    },
+    "stability_analysis": {
+        "metrics": [
+            "Spearman Correlation",
+            "Kendall Tau-b",
+            "Top-5 Overlap",
+            "Top-10 Overlap",
+            "Top-20 Overlap"
+        ],
+        "top_k_values": [
+            5,
+            10,
+            20
+        ],
+        "predictor_spaces": [
+            "Full",
+            "Active"
+        ],
+        "cross_population_pairs_per_contrast": 400,
+        "within_reference_pairs": 190,
+        "cross_population_stability_records": 1600,
+        "within_reference_stability_records": 380,
+        "reference_quantile": 0.025,
+        "reference_thresholds": [
+            "Empirical 2.5th percentile",
+            "Observed minimum"
+        ],
+        "formal_significance_testing": false,
+        "formal_equivalence_testing": false
+    },
+    "analytical_verification": {
+        "introduced_retrospectively": true,
+        "common_zero_importance_inactive_predictors": true,
+        "positive_active_importance": true,
+        "distinct_active_importance_values": true,
+        "transformation": "S_full = 1 - beta * (1 - S_active)",
+        "spearman_beta": 0.06130704339871938,
+        "kendall_beta": 0.2157676348547718,
+        "spearman_disagreement_compression_percentage": 93.86929566012806,
+        "kendall_disagreement_compression_percentage": 78.42323651452283,
+        "verified_sample_pairs_per_metric": 990,
+        "maximum_absolute_error": 2.220446049250313e-16,
+        "verification_tolerance": 1e-12,
+        "reference_threshold_percentage_invariance": true
+    },
+    "integrated_analysis": {
+        "primary_predictive_metric": "AUROC",
+        "primary_explanation_predictor_space": "Active",
+        "population_contrasts": [
+            "OOT",
+            "OOU"
+        ],
+        "analysis_type": "Descriptive comparative evaluation",
+        "formal_association_testing": false,
+        "causal_inference": false
+    },
+    "software_versions": {
+        "Python": "3.12.10",
+        "pandas": "3.0.6",
+        "NumPy": "2.5.3",
+        "SciPy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "LightGBM": "4.7.0",
+        "PyArrow": "25.0.1",
+        "Joblib": "1.6.0"
+    },
+    "artefact_validation": {
+        "validated_artefacts": 30,
+        "passed": 30,
+        "failed": 0
+    },
+    "limitations": [
+        "Single fitted model used for explanation analysis.",
+        "Two cross-population contrasts.",
+        "Repeated pairwise stability comparisons are dependent.",
+        "Reference thresholds are descriptive empirical benchmarks.",
+        "Analytical transformations require the specified ranking conditions.",
+        "Global SHAP importance does not directly measure predictive correctness.",
+        "No causal attribution of predictive deterioration."
+    ]
+}

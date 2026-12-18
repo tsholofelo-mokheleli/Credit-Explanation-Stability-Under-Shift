@@ -1,0 +1,9 @@
+Software,Model Development Version,Performance Evaluation Version,Current Version,Model Development Status,Performance Evaluation Status
+Python,3.12.10,3.12.10,3.12.10,MATCH,MATCH
+pandas,3.0.6,3.0.6,3.0.6,MATCH,MATCH
+NumPy,2.5.3,2.5.3,2.5.3,MATCH,MATCH
+SciPy,,1.18.1,1.18.1,NOT RECORDED,MATCH
+scikit-learn,1.9.1,1.9.1,1.9.1,MATCH,MATCH
+LightGBM,4.7.0,4.7.0,4.7.0,MATCH,MATCH
+PyArrow,25.0.1,25.0.1,25.0.1,MATCH,MATCH
+Joblib,1.6.0,1.6.0,1.6.0,MATCH,MATCH

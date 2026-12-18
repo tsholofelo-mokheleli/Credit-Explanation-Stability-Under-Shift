@@ -1,0 +1,51 @@
+{
+    "explanation_model": "LightGBM",
+    "model_file": "lightgbm_frozen.joblib",
+    "implementation": "Native LightGBM TreeSHAP",
+    "output_scale": "Raw Margin",
+    "feature_dependence_convention": "Tree Path Dependent",
+    "external_background_dataset": false,
+    "num_iterations": 150,
+    "sigmoid_parameter": 1.0,
+    "reference_population": "OOS",
+    "evaluation_populations": [
+        "OOS",
+        "OOT",
+        "OOU"
+    ],
+    "full_predictor_count": 1466,
+    "active_predictor_count": 521,
+    "inactive_predictor_count": 945,
+    "validation_sample_size": 100,
+    "validation_random_state": 43,
+    "validation_sampling_with_replacement": false,
+    "validation_outcome_stratification": false,
+    "validation_observations": 300,
+    "validation_sample_file": "shap_validation_samples.parquet",
+    "reference_base_value": -0.7359363306365957,
+    "numerical_tolerances": {
+        "additivity_atol": 1e-08,
+        "additivity_rtol": 1e-08,
+        "prediction_atol": 1e-10,
+        "prediction_rtol": 1e-10,
+        "inactive_atol": 1e-12,
+        "base_value_atol": 1e-10
+    },
+    "validation": {
+        "population_level_checks_passed": true,
+        "cross_population_base_value_checks_passed": true,
+        "population_level_validation_checks": 30
+    },
+    "model_retraining": false,
+    "prediction_calibration": false,
+    "software_versions": {
+        "Python": "3.12.10",
+        "pandas": "3.0.6",
+        "NumPy": "2.5.3",
+        "SciPy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "LightGBM": "4.7.0",
+        "PyArrow": "25.0.1",
+        "Joblib": "1.6.0"
+    }
+}

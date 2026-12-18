@@ -1,0 +1,4 @@
+Population,Repetitions,Observations,Maximum_Additivity_Error,Maximum_Prediction_Reconstruction_Error,Maximum_Pipeline_Prediction_Error,Maximum_Saved_Prediction_Error,Maximum_Inactive_Contribution,Maximum_Base_Value_Range
+OOS,20,50000,1.6053824936079764e-13,3.6637359812630166e-14,0.0,0.0,0.0,0.0
+OOT,20,50000,1.4654943925052066e-13,3.574918139293004e-14,0.0,0.0,0.0,0.0
+OOU,20,50000,1.4921397450962104e-13,3.6193270602780103e-14,0.0,0.0,0.0,0.0

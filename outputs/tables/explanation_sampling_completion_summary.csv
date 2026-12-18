@@ -1,0 +1,14 @@
+Attribute,Value
+Evaluation Populations,3
+Sample Size,2500
+Repetitions per Population,20
+Total Explanation Samples,60
+Total Sample Membership Records,150000
+Unique Sampled Observations,140706
+Pairwise Sample Overlap Comparisons,570
+Within-OOS Sample Comparisons,190
+Sampling Validation Checks,540
+Sampling Validation,PASS
+Sample Reproducibility,PASS
+Saved Membership Verification,PASS
+SHAP Generation,Pending

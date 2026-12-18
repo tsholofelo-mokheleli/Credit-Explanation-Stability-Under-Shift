@@ -1,0 +1,1021 @@
+Population,Repetition,Validation Check,Passed,Status
+OOS,1,Full Predictor Count,True,PASS
+OOS,1,Unique Predictors,True,PASS
+OOS,1,Predictor Ordering,True,PASS
+OOS,1,Active Predictor Set,True,PASS
+OOS,1,Inactive Predictor Set,True,PASS
+OOS,1,Finite Importance,True,PASS
+OOS,1,Non-negative Importance,True,PASS
+OOS,1,Positive Total Importance,True,PASS
+OOS,1,Finite Normalised Importance,True,PASS
+OOS,1,Normalised Importance Range,True,PASS
+OOS,1,Normalised Importance Sum,True,PASS
+OOS,1,Inactive Importance,True,PASS
+OOS,1,Full Rank Range,True,PASS
+OOS,1,Active Rank Range,True,PASS
+OOS,1,Inactive Rank Exclusion,True,PASS
+OOS,1,Full Rank Sum,True,PASS
+OOS,1,Active Rank Sum,True,PASS
+OOS,2,Full Predictor Count,True,PASS
+OOS,2,Unique Predictors,True,PASS
+OOS,2,Predictor Ordering,True,PASS
+OOS,2,Active Predictor Set,True,PASS
+OOS,2,Inactive Predictor Set,True,PASS
+OOS,2,Finite Importance,True,PASS
+OOS,2,Non-negative Importance,True,PASS
+OOS,2,Positive Total Importance,True,PASS
+OOS,2,Finite Normalised Importance,True,PASS
+OOS,2,Normalised Importance Range,True,PASS
+OOS,2,Normalised Importance Sum,True,PASS
+OOS,2,Inactive Importance,True,PASS
+OOS,2,Full Rank Range,True,PASS
+OOS,2,Active Rank Range,True,PASS
+OOS,2,Inactive Rank Exclusion,True,PASS
+OOS,2,Full Rank Sum,True,PASS
+OOS,2,Active Rank Sum,True,PASS
+OOS,3,Full Predictor Count,True,PASS
+OOS,3,Unique Predictors,True,PASS
+OOS,3,Predictor Ordering,True,PASS
+OOS,3,Active Predictor Set,True,PASS
+OOS,3,Inactive Predictor Set,True,PASS
+OOS,3,Finite Importance,True,PASS
+OOS,3,Non-negative Importance,True,PASS
+OOS,3,Positive Total Importance,True,PASS
+OOS,3,Finite Normalised Importance,True,PASS
+OOS,3,Normalised Importance Range,True,PASS
+OOS,3,Normalised Importance Sum,True,PASS
+OOS,3,Inactive Importance,True,PASS
+OOS,3,Full Rank Range,True,PASS
+OOS,3,Active Rank Range,True,PASS
+OOS,3,Inactive Rank Exclusion,True,PASS
+OOS,3,Full Rank Sum,True,PASS
+OOS,3,Active Rank Sum,True,PASS
+OOS,4,Full Predictor Count,True,PASS
+OOS,4,Unique Predictors,True,PASS
+OOS,4,Predictor Ordering,True,PASS
+OOS,4,Active Predictor Set,True,PASS
+OOS,4,Inactive Predictor Set,True,PASS
+OOS,4,Finite Importance,True,PASS
+OOS,4,Non-negative Importance,True,PASS
+OOS,4,Positive Total Importance,True,PASS
+OOS,4,Finite Normalised Importance,True,PASS
+OOS,4,Normalised Importance Range,True,PASS
+OOS,4,Normalised Importance Sum,True,PASS
+OOS,4,Inactive Importance,True,PASS
+OOS,4,Full Rank Range,True,PASS
+OOS,4,Active Rank Range,True,PASS
+OOS,4,Inactive Rank Exclusion,True,PASS
+OOS,4,Full Rank Sum,True,PASS
+OOS,4,Active Rank Sum,True,PASS
+OOS,5,Full Predictor Count,True,PASS
+OOS,5,Unique Predictors,True,PASS
+OOS,5,Predictor Ordering,True,PASS
+OOS,5,Active Predictor Set,True,PASS
+OOS,5,Inactive Predictor Set,True,PASS
+OOS,5,Finite Importance,True,PASS
+OOS,5,Non-negative Importance,True,PASS
+OOS,5,Positive Total Importance,True,PASS
+OOS,5,Finite Normalised Importance,True,PASS
+OOS,5,Normalised Importance Range,True,PASS
+OOS,5,Normalised Importance Sum,True,PASS
+OOS,5,Inactive Importance,True,PASS
+OOS,5,Full Rank Range,True,PASS
+OOS,5,Active Rank Range,True,PASS
+OOS,5,Inactive Rank Exclusion,True,PASS
+OOS,5,Full Rank Sum,True,PASS
+OOS,5,Active Rank Sum,True,PASS
+OOS,6,Full Predictor Count,True,PASS
+OOS,6,Unique Predictors,True,PASS
+OOS,6,Predictor Ordering,True,PASS
+OOS,6,Active Predictor Set,True,PASS
+OOS,6,Inactive Predictor Set,True,PASS
+OOS,6,Finite Importance,True,PASS
+OOS,6,Non-negative Importance,True,PASS
+OOS,6,Positive Total Importance,True,PASS
+OOS,6,Finite Normalised Importance,True,PASS
+OOS,6,Normalised Importance Range,True,PASS
+OOS,6,Normalised Importance Sum,True,PASS
+OOS,6,Inactive Importance,True,PASS
+OOS,6,Full Rank Range,True,PASS
+OOS,6,Active Rank Range,True,PASS
+OOS,6,Inactive Rank Exclusion,True,PASS
+OOS,6,Full Rank Sum,True,PASS
+OOS,6,Active Rank Sum,True,PASS
+OOS,7,Full Predictor Count,True,PASS
+OOS,7,Unique Predictors,True,PASS
+OOS,7,Predictor Ordering,True,PASS
+OOS,7,Active Predictor Set,True,PASS
+OOS,7,Inactive Predictor Set,True,PASS
+OOS,7,Finite Importance,True,PASS
+OOS,7,Non-negative Importance,True,PASS
+OOS,7,Positive Total Importance,True,PASS
+OOS,7,Finite Normalised Importance,True,PASS
+OOS,7,Normalised Importance Range,True,PASS
+OOS,7,Normalised Importance Sum,True,PASS
+OOS,7,Inactive Importance,True,PASS
+OOS,7,Full Rank Range,True,PASS
+OOS,7,Active Rank Range,True,PASS
+OOS,7,Inactive Rank Exclusion,True,PASS
+OOS,7,Full Rank Sum,True,PASS
+OOS,7,Active Rank Sum,True,PASS
+OOS,8,Full Predictor Count,True,PASS
+OOS,8,Unique Predictors,True,PASS
+OOS,8,Predictor Ordering,True,PASS
+OOS,8,Active Predictor Set,True,PASS
+OOS,8,Inactive Predictor Set,True,PASS
+OOS,8,Finite Importance,True,PASS
+OOS,8,Non-negative Importance,True,PASS
+OOS,8,Positive Total Importance,True,PASS
+OOS,8,Finite Normalised Importance,True,PASS
+OOS,8,Normalised Importance Range,True,PASS
+OOS,8,Normalised Importance Sum,True,PASS
+OOS,8,Inactive Importance,True,PASS
+OOS,8,Full Rank Range,True,PASS
+OOS,8,Active Rank Range,True,PASS
+OOS,8,Inactive Rank Exclusion,True,PASS
+OOS,8,Full Rank Sum,True,PASS
+OOS,8,Active Rank Sum,True,PASS
+OOS,9,Full Predictor Count,True,PASS
+OOS,9,Unique Predictors,True,PASS
+OOS,9,Predictor Ordering,True,PASS
+OOS,9,Active Predictor Set,True,PASS
+OOS,9,Inactive Predictor Set,True,PASS
+OOS,9,Finite Importance,True,PASS
+OOS,9,Non-negative Importance,True,PASS
+OOS,9,Positive Total Importance,True,PASS
+OOS,9,Finite Normalised Importance,True,PASS
+OOS,9,Normalised Importance Range,True,PASS
+OOS,9,Normalised Importance Sum,True,PASS
+OOS,9,Inactive Importance,True,PASS
+OOS,9,Full Rank Range,True,PASS
+OOS,9,Active Rank Range,True,PASS
+OOS,9,Inactive Rank Exclusion,True,PASS
+OOS,9,Full Rank Sum,True,PASS
+OOS,9,Active Rank Sum,True,PASS
+OOS,10,Full Predictor Count,True,PASS
+OOS,10,Unique Predictors,True,PASS
+OOS,10,Predictor Ordering,True,PASS
+OOS,10,Active Predictor Set,True,PASS
+OOS,10,Inactive Predictor Set,True,PASS
+OOS,10,Finite Importance,True,PASS
+OOS,10,Non-negative Importance,True,PASS
+OOS,10,Positive Total Importance,True,PASS
+OOS,10,Finite Normalised Importance,True,PASS
+OOS,10,Normalised Importance Range,True,PASS
+OOS,10,Normalised Importance Sum,True,PASS
+OOS,10,Inactive Importance,True,PASS
+OOS,10,Full Rank Range,True,PASS
+OOS,10,Active Rank Range,True,PASS
+OOS,10,Inactive Rank Exclusion,True,PASS
+OOS,10,Full Rank Sum,True,PASS
+OOS,10,Active Rank Sum,True,PASS
+OOS,11,Full Predictor Count,True,PASS
+OOS,11,Unique Predictors,True,PASS
+OOS,11,Predictor Ordering,True,PASS
+OOS,11,Active Predictor Set,True,PASS
+OOS,11,Inactive Predictor Set,True,PASS
+OOS,11,Finite Importance,True,PASS
+OOS,11,Non-negative Importance,True,PASS
+OOS,11,Positive Total Importance,True,PASS
+OOS,11,Finite Normalised Importance,True,PASS
+OOS,11,Normalised Importance Range,True,PASS
+OOS,11,Normalised Importance Sum,True,PASS
+OOS,11,Inactive Importance,True,PASS
+OOS,11,Full Rank Range,True,PASS
+OOS,11,Active Rank Range,True,PASS
+OOS,11,Inactive Rank Exclusion,True,PASS
+OOS,11,Full Rank Sum,True,PASS
+OOS,11,Active Rank Sum,True,PASS
+OOS,12,Full Predictor Count,True,PASS
+OOS,12,Unique Predictors,True,PASS
+OOS,12,Predictor Ordering,True,PASS
+OOS,12,Active Predictor Set,True,PASS
+OOS,12,Inactive Predictor Set,True,PASS
+OOS,12,Finite Importance,True,PASS
+OOS,12,Non-negative Importance,True,PASS
+OOS,12,Positive Total Importance,True,PASS
+OOS,12,Finite Normalised Importance,True,PASS
+OOS,12,Normalised Importance Range,True,PASS
+OOS,12,Normalised Importance Sum,True,PASS
+OOS,12,Inactive Importance,True,PASS
+OOS,12,Full Rank Range,True,PASS
+OOS,12,Active Rank Range,True,PASS
+OOS,12,Inactive Rank Exclusion,True,PASS
+OOS,12,Full Rank Sum,True,PASS
+OOS,12,Active Rank Sum,True,PASS
+OOS,13,Full Predictor Count,True,PASS
+OOS,13,Unique Predictors,True,PASS
+OOS,13,Predictor Ordering,True,PASS
+OOS,13,Active Predictor Set,True,PASS
+OOS,13,Inactive Predictor Set,True,PASS
+OOS,13,Finite Importance,True,PASS
+OOS,13,Non-negative Importance,True,PASS
+OOS,13,Positive Total Importance,True,PASS
+OOS,13,Finite Normalised Importance,True,PASS
+OOS,13,Normalised Importance Range,True,PASS
+OOS,13,Normalised Importance Sum,True,PASS
+OOS,13,Inactive Importance,True,PASS
+OOS,13,Full Rank Range,True,PASS
+OOS,13,Active Rank Range,True,PASS
+OOS,13,Inactive Rank Exclusion,True,PASS
+OOS,13,Full Rank Sum,True,PASS
+OOS,13,Active Rank Sum,True,PASS
+OOS,14,Full Predictor Count,True,PASS
+OOS,14,Unique Predictors,True,PASS
+OOS,14,Predictor Ordering,True,PASS
+OOS,14,Active Predictor Set,True,PASS
+OOS,14,Inactive Predictor Set,True,PASS
+OOS,14,Finite Importance,True,PASS
+OOS,14,Non-negative Importance,True,PASS
+OOS,14,Positive Total Importance,True,PASS
+OOS,14,Finite Normalised Importance,True,PASS
+OOS,14,Normalised Importance Range,True,PASS
+OOS,14,Normalised Importance Sum,True,PASS
+OOS,14,Inactive Importance,True,PASS
+OOS,14,Full Rank Range,True,PASS
+OOS,14,Active Rank Range,True,PASS
+OOS,14,Inactive Rank Exclusion,True,PASS
+OOS,14,Full Rank Sum,True,PASS
+OOS,14,Active Rank Sum,True,PASS
+OOS,15,Full Predictor Count,True,PASS
+OOS,15,Unique Predictors,True,PASS
+OOS,15,Predictor Ordering,True,PASS
+OOS,15,Active Predictor Set,True,PASS
+OOS,15,Inactive Predictor Set,True,PASS
+OOS,15,Finite Importance,True,PASS
+OOS,15,Non-negative Importance,True,PASS
+OOS,15,Positive Total Importance,True,PASS
+OOS,15,Finite Normalised Importance,True,PASS
+OOS,15,Normalised Importance Range,True,PASS
+OOS,15,Normalised Importance Sum,True,PASS
+OOS,15,Inactive Importance,True,PASS
+OOS,15,Full Rank Range,True,PASS
+OOS,15,Active Rank Range,True,PASS
+OOS,15,Inactive Rank Exclusion,True,PASS
+OOS,15,Full Rank Sum,True,PASS
+OOS,15,Active Rank Sum,True,PASS
+OOS,16,Full Predictor Count,True,PASS
+OOS,16,Unique Predictors,True,PASS
+OOS,16,Predictor Ordering,True,PASS
+OOS,16,Active Predictor Set,True,PASS
+OOS,16,Inactive Predictor Set,True,PASS
+OOS,16,Finite Importance,True,PASS
+OOS,16,Non-negative Importance,True,PASS
+OOS,16,Positive Total Importance,True,PASS
+OOS,16,Finite Normalised Importance,True,PASS
+OOS,16,Normalised Importance Range,True,PASS
+OOS,16,Normalised Importance Sum,True,PASS
+OOS,16,Inactive Importance,True,PASS
+OOS,16,Full Rank Range,True,PASS
+OOS,16,Active Rank Range,True,PASS
+OOS,16,Inactive Rank Exclusion,True,PASS
+OOS,16,Full Rank Sum,True,PASS
+OOS,16,Active Rank Sum,True,PASS
+OOS,17,Full Predictor Count,True,PASS
+OOS,17,Unique Predictors,True,PASS
+OOS,17,Predictor Ordering,True,PASS
+OOS,17,Active Predictor Set,True,PASS
+OOS,17,Inactive Predictor Set,True,PASS
+OOS,17,Finite Importance,True,PASS
+OOS,17,Non-negative Importance,True,PASS
+OOS,17,Positive Total Importance,True,PASS
+OOS,17,Finite Normalised Importance,True,PASS
+OOS,17,Normalised Importance Range,True,PASS
+OOS,17,Normalised Importance Sum,True,PASS
+OOS,17,Inactive Importance,True,PASS
+OOS,17,Full Rank Range,True,PASS
+OOS,17,Active Rank Range,True,PASS
+OOS,17,Inactive Rank Exclusion,True,PASS
+OOS,17,Full Rank Sum,True,PASS
+OOS,17,Active Rank Sum,True,PASS
+OOS,18,Full Predictor Count,True,PASS
+OOS,18,Unique Predictors,True,PASS
+OOS,18,Predictor Ordering,True,PASS
+OOS,18,Active Predictor Set,True,PASS
+OOS,18,Inactive Predictor Set,True,PASS
+OOS,18,Finite Importance,True,PASS
+OOS,18,Non-negative Importance,True,PASS
+OOS,18,Positive Total Importance,True,PASS
+OOS,18,Finite Normalised Importance,True,PASS
+OOS,18,Normalised Importance Range,True,PASS
+OOS,18,Normalised Importance Sum,True,PASS
+OOS,18,Inactive Importance,True,PASS
+OOS,18,Full Rank Range,True,PASS
+OOS,18,Active Rank Range,True,PASS
+OOS,18,Inactive Rank Exclusion,True,PASS
+OOS,18,Full Rank Sum,True,PASS
+OOS,18,Active Rank Sum,True,PASS
+OOS,19,Full Predictor Count,True,PASS
+OOS,19,Unique Predictors,True,PASS
+OOS,19,Predictor Ordering,True,PASS
+OOS,19,Active Predictor Set,True,PASS
+OOS,19,Inactive Predictor Set,True,PASS
+OOS,19,Finite Importance,True,PASS
+OOS,19,Non-negative Importance,True,PASS
+OOS,19,Positive Total Importance,True,PASS
+OOS,19,Finite Normalised Importance,True,PASS
+OOS,19,Normalised Importance Range,True,PASS
+OOS,19,Normalised Importance Sum,True,PASS
+OOS,19,Inactive Importance,True,PASS
+OOS,19,Full Rank Range,True,PASS
+OOS,19,Active Rank Range,True,PASS
+OOS,19,Inactive Rank Exclusion,True,PASS
+OOS,19,Full Rank Sum,True,PASS
+OOS,19,Active Rank Sum,True,PASS
+OOS,20,Full Predictor Count,True,PASS
+OOS,20,Unique Predictors,True,PASS
+OOS,20,Predictor Ordering,True,PASS
+OOS,20,Active Predictor Set,True,PASS
+OOS,20,Inactive Predictor Set,True,PASS
+OOS,20,Finite Importance,True,PASS
+OOS,20,Non-negative Importance,True,PASS
+OOS,20,Positive Total Importance,True,PASS
+OOS,20,Finite Normalised Importance,True,PASS
+OOS,20,Normalised Importance Range,True,PASS
+OOS,20,Normalised Importance Sum,True,PASS
+OOS,20,Inactive Importance,True,PASS
+OOS,20,Full Rank Range,True,PASS
+OOS,20,Active Rank Range,True,PASS
+OOS,20,Inactive Rank Exclusion,True,PASS
+OOS,20,Full Rank Sum,True,PASS
+OOS,20,Active Rank Sum,True,PASS
+OOT,1,Full Predictor Count,True,PASS
+OOT,1,Unique Predictors,True,PASS
+OOT,1,Predictor Ordering,True,PASS
+OOT,1,Active Predictor Set,True,PASS
+OOT,1,Inactive Predictor Set,True,PASS
+OOT,1,Finite Importance,True,PASS
+OOT,1,Non-negative Importance,True,PASS
+OOT,1,Positive Total Importance,True,PASS
+OOT,1,Finite Normalised Importance,True,PASS
+OOT,1,Normalised Importance Range,True,PASS
+OOT,1,Normalised Importance Sum,True,PASS
+OOT,1,Inactive Importance,True,PASS
+OOT,1,Full Rank Range,True,PASS
+OOT,1,Active Rank Range,True,PASS
+OOT,1,Inactive Rank Exclusion,True,PASS
+OOT,1,Full Rank Sum,True,PASS
+OOT,1,Active Rank Sum,True,PASS
+OOT,2,Full Predictor Count,True,PASS
+OOT,2,Unique Predictors,True,PASS
+OOT,2,Predictor Ordering,True,PASS
+OOT,2,Active Predictor Set,True,PASS
+OOT,2,Inactive Predictor Set,True,PASS
+OOT,2,Finite Importance,True,PASS
+OOT,2,Non-negative Importance,True,PASS
+OOT,2,Positive Total Importance,True,PASS
+OOT,2,Finite Normalised Importance,True,PASS
+OOT,2,Normalised Importance Range,True,PASS
+OOT,2,Normalised Importance Sum,True,PASS
+OOT,2,Inactive Importance,True,PASS
+OOT,2,Full Rank Range,True,PASS
+OOT,2,Active Rank Range,True,PASS
+OOT,2,Inactive Rank Exclusion,True,PASS
+OOT,2,Full Rank Sum,True,PASS
+OOT,2,Active Rank Sum,True,PASS
+OOT,3,Full Predictor Count,True,PASS
+OOT,3,Unique Predictors,True,PASS
+OOT,3,Predictor Ordering,True,PASS
+OOT,3,Active Predictor Set,True,PASS
+OOT,3,Inactive Predictor Set,True,PASS
+OOT,3,Finite Importance,True,PASS
+OOT,3,Non-negative Importance,True,PASS
+OOT,3,Positive Total Importance,True,PASS
+OOT,3,Finite Normalised Importance,True,PASS
+OOT,3,Normalised Importance Range,True,PASS
+OOT,3,Normalised Importance Sum,True,PASS
+OOT,3,Inactive Importance,True,PASS
+OOT,3,Full Rank Range,True,PASS
+OOT,3,Active Rank Range,True,PASS
+OOT,3,Inactive Rank Exclusion,True,PASS
+OOT,3,Full Rank Sum,True,PASS
+OOT,3,Active Rank Sum,True,PASS
+OOT,4,Full Predictor Count,True,PASS
+OOT,4,Unique Predictors,True,PASS
+OOT,4,Predictor Ordering,True,PASS
+OOT,4,Active Predictor Set,True,PASS
+OOT,4,Inactive Predictor Set,True,PASS
+OOT,4,Finite Importance,True,PASS
+OOT,4,Non-negative Importance,True,PASS
+OOT,4,Positive Total Importance,True,PASS
+OOT,4,Finite Normalised Importance,True,PASS
+OOT,4,Normalised Importance Range,True,PASS
+OOT,4,Normalised Importance Sum,True,PASS
+OOT,4,Inactive Importance,True,PASS
+OOT,4,Full Rank Range,True,PASS
+OOT,4,Active Rank Range,True,PASS
+OOT,4,Inactive Rank Exclusion,True,PASS
+OOT,4,Full Rank Sum,True,PASS
+OOT,4,Active Rank Sum,True,PASS
+OOT,5,Full Predictor Count,True,PASS
+OOT,5,Unique Predictors,True,PASS
+OOT,5,Predictor Ordering,True,PASS
+OOT,5,Active Predictor Set,True,PASS
+OOT,5,Inactive Predictor Set,True,PASS
+OOT,5,Finite Importance,True,PASS
+OOT,5,Non-negative Importance,True,PASS
+OOT,5,Positive Total Importance,True,PASS
+OOT,5,Finite Normalised Importance,True,PASS
+OOT,5,Normalised Importance Range,True,PASS
+OOT,5,Normalised Importance Sum,True,PASS
+OOT,5,Inactive Importance,True,PASS
+OOT,5,Full Rank Range,True,PASS
+OOT,5,Active Rank Range,True,PASS
+OOT,5,Inactive Rank Exclusion,True,PASS
+OOT,5,Full Rank Sum,True,PASS
+OOT,5,Active Rank Sum,True,PASS
+OOT,6,Full Predictor Count,True,PASS
+OOT,6,Unique Predictors,True,PASS
+OOT,6,Predictor Ordering,True,PASS
+OOT,6,Active Predictor Set,True,PASS
+OOT,6,Inactive Predictor Set,True,PASS
+OOT,6,Finite Importance,True,PASS
+OOT,6,Non-negative Importance,True,PASS
+OOT,6,Positive Total Importance,True,PASS
+OOT,6,Finite Normalised Importance,True,PASS
+OOT,6,Normalised Importance Range,True,PASS
+OOT,6,Normalised Importance Sum,True,PASS
+OOT,6,Inactive Importance,True,PASS
+OOT,6,Full Rank Range,True,PASS
+OOT,6,Active Rank Range,True,PASS
+OOT,6,Inactive Rank Exclusion,True,PASS
+OOT,6,Full Rank Sum,True,PASS
+OOT,6,Active Rank Sum,True,PASS
+OOT,7,Full Predictor Count,True,PASS
+OOT,7,Unique Predictors,True,PASS
+OOT,7,Predictor Ordering,True,PASS
+OOT,7,Active Predictor Set,True,PASS
+OOT,7,Inactive Predictor Set,True,PASS
+OOT,7,Finite Importance,True,PASS
+OOT,7,Non-negative Importance,True,PASS
+OOT,7,Positive Total Importance,True,PASS
+OOT,7,Finite Normalised Importance,True,PASS
+OOT,7,Normalised Importance Range,True,PASS
+OOT,7,Normalised Importance Sum,True,PASS
+OOT,7,Inactive Importance,True,PASS
+OOT,7,Full Rank Range,True,PASS
+OOT,7,Active Rank Range,True,PASS
+OOT,7,Inactive Rank Exclusion,True,PASS
+OOT,7,Full Rank Sum,True,PASS
+OOT,7,Active Rank Sum,True,PASS
+OOT,8,Full Predictor Count,True,PASS
+OOT,8,Unique Predictors,True,PASS
+OOT,8,Predictor Ordering,True,PASS
+OOT,8,Active Predictor Set,True,PASS
+OOT,8,Inactive Predictor Set,True,PASS
+OOT,8,Finite Importance,True,PASS
+OOT,8,Non-negative Importance,True,PASS
+OOT,8,Positive Total Importance,True,PASS
+OOT,8,Finite Normalised Importance,True,PASS
+OOT,8,Normalised Importance Range,True,PASS
+OOT,8,Normalised Importance Sum,True,PASS
+OOT,8,Inactive Importance,True,PASS
+OOT,8,Full Rank Range,True,PASS
+OOT,8,Active Rank Range,True,PASS
+OOT,8,Inactive Rank Exclusion,True,PASS
+OOT,8,Full Rank Sum,True,PASS
+OOT,8,Active Rank Sum,True,PASS
+OOT,9,Full Predictor Count,True,PASS
+OOT,9,Unique Predictors,True,PASS
+OOT,9,Predictor Ordering,True,PASS
+OOT,9,Active Predictor Set,True,PASS
+OOT,9,Inactive Predictor Set,True,PASS
+OOT,9,Finite Importance,True,PASS
+OOT,9,Non-negative Importance,True,PASS
+OOT,9,Positive Total Importance,True,PASS
+OOT,9,Finite Normalised Importance,True,PASS
+OOT,9,Normalised Importance Range,True,PASS
+OOT,9,Normalised Importance Sum,True,PASS
+OOT,9,Inactive Importance,True,PASS
+OOT,9,Full Rank Range,True,PASS
+OOT,9,Active Rank Range,True,PASS
+OOT,9,Inactive Rank Exclusion,True,PASS
+OOT,9,Full Rank Sum,True,PASS
+OOT,9,Active Rank Sum,True,PASS
+OOT,10,Full Predictor Count,True,PASS
+OOT,10,Unique Predictors,True,PASS
+OOT,10,Predictor Ordering,True,PASS
+OOT,10,Active Predictor Set,True,PASS
+OOT,10,Inactive Predictor Set,True,PASS
+OOT,10,Finite Importance,True,PASS
+OOT,10,Non-negative Importance,True,PASS
+OOT,10,Positive Total Importance,True,PASS
+OOT,10,Finite Normalised Importance,True,PASS
+OOT,10,Normalised Importance Range,True,PASS
+OOT,10,Normalised Importance Sum,True,PASS
+OOT,10,Inactive Importance,True,PASS
+OOT,10,Full Rank Range,True,PASS
+OOT,10,Active Rank Range,True,PASS
+OOT,10,Inactive Rank Exclusion,True,PASS
+OOT,10,Full Rank Sum,True,PASS
+OOT,10,Active Rank Sum,True,PASS
+OOT,11,Full Predictor Count,True,PASS
+OOT,11,Unique Predictors,True,PASS
+OOT,11,Predictor Ordering,True,PASS
+OOT,11,Active Predictor Set,True,PASS
+OOT,11,Inactive Predictor Set,True,PASS
+OOT,11,Finite Importance,True,PASS
+OOT,11,Non-negative Importance,True,PASS
+OOT,11,Positive Total Importance,True,PASS
+OOT,11,Finite Normalised Importance,True,PASS
+OOT,11,Normalised Importance Range,True,PASS
+OOT,11,Normalised Importance Sum,True,PASS
+OOT,11,Inactive Importance,True,PASS
+OOT,11,Full Rank Range,True,PASS
+OOT,11,Active Rank Range,True,PASS
+OOT,11,Inactive Rank Exclusion,True,PASS
+OOT,11,Full Rank Sum,True,PASS
+OOT,11,Active Rank Sum,True,PASS
+OOT,12,Full Predictor Count,True,PASS
+OOT,12,Unique Predictors,True,PASS
+OOT,12,Predictor Ordering,True,PASS
+OOT,12,Active Predictor Set,True,PASS
+OOT,12,Inactive Predictor Set,True,PASS
+OOT,12,Finite Importance,True,PASS
+OOT,12,Non-negative Importance,True,PASS
+OOT,12,Positive Total Importance,True,PASS
+OOT,12,Finite Normalised Importance,True,PASS
+OOT,12,Normalised Importance Range,True,PASS
+OOT,12,Normalised Importance Sum,True,PASS
+OOT,12,Inactive Importance,True,PASS
+OOT,12,Full Rank Range,True,PASS
+OOT,12,Active Rank Range,True,PASS
+OOT,12,Inactive Rank Exclusion,True,PASS
+OOT,12,Full Rank Sum,True,PASS
+OOT,12,Active Rank Sum,True,PASS
+OOT,13,Full Predictor Count,True,PASS
+OOT,13,Unique Predictors,True,PASS
+OOT,13,Predictor Ordering,True,PASS
+OOT,13,Active Predictor Set,True,PASS
+OOT,13,Inactive Predictor Set,True,PASS
+OOT,13,Finite Importance,True,PASS
+OOT,13,Non-negative Importance,True,PASS
+OOT,13,Positive Total Importance,True,PASS
+OOT,13,Finite Normalised Importance,True,PASS
+OOT,13,Normalised Importance Range,True,PASS
+OOT,13,Normalised Importance Sum,True,PASS
+OOT,13,Inactive Importance,True,PASS
+OOT,13,Full Rank Range,True,PASS
+OOT,13,Active Rank Range,True,PASS
+OOT,13,Inactive Rank Exclusion,True,PASS
+OOT,13,Full Rank Sum,True,PASS
+OOT,13,Active Rank Sum,True,PASS
+OOT,14,Full Predictor Count,True,PASS
+OOT,14,Unique Predictors,True,PASS
+OOT,14,Predictor Ordering,True,PASS
+OOT,14,Active Predictor Set,True,PASS
+OOT,14,Inactive Predictor Set,True,PASS
+OOT,14,Finite Importance,True,PASS
+OOT,14,Non-negative Importance,True,PASS
+OOT,14,Positive Total Importance,True,PASS
+OOT,14,Finite Normalised Importance,True,PASS
+OOT,14,Normalised Importance Range,True,PASS
+OOT,14,Normalised Importance Sum,True,PASS
+OOT,14,Inactive Importance,True,PASS
+OOT,14,Full Rank Range,True,PASS
+OOT,14,Active Rank Range,True,PASS
+OOT,14,Inactive Rank Exclusion,True,PASS
+OOT,14,Full Rank Sum,True,PASS
+OOT,14,Active Rank Sum,True,PASS
+OOT,15,Full Predictor Count,True,PASS
+OOT,15,Unique Predictors,True,PASS
+OOT,15,Predictor Ordering,True,PASS
+OOT,15,Active Predictor Set,True,PASS
+OOT,15,Inactive Predictor Set,True,PASS
+OOT,15,Finite Importance,True,PASS
+OOT,15,Non-negative Importance,True,PASS
+OOT,15,Positive Total Importance,True,PASS
+OOT,15,Finite Normalised Importance,True,PASS
+OOT,15,Normalised Importance Range,True,PASS
+OOT,15,Normalised Importance Sum,True,PASS
+OOT,15,Inactive Importance,True,PASS
+OOT,15,Full Rank Range,True,PASS
+OOT,15,Active Rank Range,True,PASS
+OOT,15,Inactive Rank Exclusion,True,PASS
+OOT,15,Full Rank Sum,True,PASS
+OOT,15,Active Rank Sum,True,PASS
+OOT,16,Full Predictor Count,True,PASS
+OOT,16,Unique Predictors,True,PASS
+OOT,16,Predictor Ordering,True,PASS
+OOT,16,Active Predictor Set,True,PASS
+OOT,16,Inactive Predictor Set,True,PASS
+OOT,16,Finite Importance,True,PASS
+OOT,16,Non-negative Importance,True,PASS
+OOT,16,Positive Total Importance,True,PASS
+OOT,16,Finite Normalised Importance,True,PASS
+OOT,16,Normalised Importance Range,True,PASS
+OOT,16,Normalised Importance Sum,True,PASS
+OOT,16,Inactive Importance,True,PASS
+OOT,16,Full Rank Range,True,PASS
+OOT,16,Active Rank Range,True,PASS
+OOT,16,Inactive Rank Exclusion,True,PASS
+OOT,16,Full Rank Sum,True,PASS
+OOT,16,Active Rank Sum,True,PASS
+OOT,17,Full Predictor Count,True,PASS
+OOT,17,Unique Predictors,True,PASS
+OOT,17,Predictor Ordering,True,PASS
+OOT,17,Active Predictor Set,True,PASS
+OOT,17,Inactive Predictor Set,True,PASS
+OOT,17,Finite Importance,True,PASS
+OOT,17,Non-negative Importance,True,PASS
+OOT,17,Positive Total Importance,True,PASS
+OOT,17,Finite Normalised Importance,True,PASS
+OOT,17,Normalised Importance Range,True,PASS
+OOT,17,Normalised Importance Sum,True,PASS
+OOT,17,Inactive Importance,True,PASS
+OOT,17,Full Rank Range,True,PASS
+OOT,17,Active Rank Range,True,PASS
+OOT,17,Inactive Rank Exclusion,True,PASS
+OOT,17,Full Rank Sum,True,PASS
+OOT,17,Active Rank Sum,True,PASS
+OOT,18,Full Predictor Count,True,PASS
+OOT,18,Unique Predictors,True,PASS
+OOT,18,Predictor Ordering,True,PASS
+OOT,18,Active Predictor Set,True,PASS
+OOT,18,Inactive Predictor Set,True,PASS
+OOT,18,Finite Importance,True,PASS
+OOT,18,Non-negative Importance,True,PASS
+OOT,18,Positive Total Importance,True,PASS
+OOT,18,Finite Normalised Importance,True,PASS
+OOT,18,Normalised Importance Range,True,PASS
+OOT,18,Normalised Importance Sum,True,PASS
+OOT,18,Inactive Importance,True,PASS
+OOT,18,Full Rank Range,True,PASS
+OOT,18,Active Rank Range,True,PASS
+OOT,18,Inactive Rank Exclusion,True,PASS
+OOT,18,Full Rank Sum,True,PASS
+OOT,18,Active Rank Sum,True,PASS
+OOT,19,Full Predictor Count,True,PASS
+OOT,19,Unique Predictors,True,PASS
+OOT,19,Predictor Ordering,True,PASS
+OOT,19,Active Predictor Set,True,PASS
+OOT,19,Inactive Predictor Set,True,PASS
+OOT,19,Finite Importance,True,PASS
+OOT,19,Non-negative Importance,True,PASS
+OOT,19,Positive Total Importance,True,PASS
+OOT,19,Finite Normalised Importance,True,PASS
+OOT,19,Normalised Importance Range,True,PASS
+OOT,19,Normalised Importance Sum,True,PASS
+OOT,19,Inactive Importance,True,PASS
+OOT,19,Full Rank Range,True,PASS
+OOT,19,Active Rank Range,True,PASS
+OOT,19,Inactive Rank Exclusion,True,PASS
+OOT,19,Full Rank Sum,True,PASS
+OOT,19,Active Rank Sum,True,PASS
+OOT,20,Full Predictor Count,True,PASS
+OOT,20,Unique Predictors,True,PASS
+OOT,20,Predictor Ordering,True,PASS
+OOT,20,Active Predictor Set,True,PASS
+OOT,20,Inactive Predictor Set,True,PASS
+OOT,20,Finite Importance,True,PASS
+OOT,20,Non-negative Importance,True,PASS
+OOT,20,Positive Total Importance,True,PASS
+OOT,20,Finite Normalised Importance,True,PASS
+OOT,20,Normalised Importance Range,True,PASS
+OOT,20,Normalised Importance Sum,True,PASS
+OOT,20,Inactive Importance,True,PASS
+OOT,20,Full Rank Range,True,PASS
+OOT,20,Active Rank Range,True,PASS
+OOT,20,Inactive Rank Exclusion,True,PASS
+OOT,20,Full Rank Sum,True,PASS
+OOT,20,Active Rank Sum,True,PASS
+OOU,1,Full Predictor Count,True,PASS
+OOU,1,Unique Predictors,True,PASS
+OOU,1,Predictor Ordering,True,PASS
+OOU,1,Active Predictor Set,True,PASS
+OOU,1,Inactive Predictor Set,True,PASS
+OOU,1,Finite Importance,True,PASS
+OOU,1,Non-negative Importance,True,PASS
+OOU,1,Positive Total Importance,True,PASS
+OOU,1,Finite Normalised Importance,True,PASS
+OOU,1,Normalised Importance Range,True,PASS
+OOU,1,Normalised Importance Sum,True,PASS
+OOU,1,Inactive Importance,True,PASS
+OOU,1,Full Rank Range,True,PASS
+OOU,1,Active Rank Range,True,PASS
+OOU,1,Inactive Rank Exclusion,True,PASS
+OOU,1,Full Rank Sum,True,PASS
+OOU,1,Active Rank Sum,True,PASS
+OOU,2,Full Predictor Count,True,PASS
+OOU,2,Unique Predictors,True,PASS
+OOU,2,Predictor Ordering,True,PASS
+OOU,2,Active Predictor Set,True,PASS
+OOU,2,Inactive Predictor Set,True,PASS
+OOU,2,Finite Importance,True,PASS
+OOU,2,Non-negative Importance,True,PASS
+OOU,2,Positive Total Importance,True,PASS
+OOU,2,Finite Normalised Importance,True,PASS
+OOU,2,Normalised Importance Range,True,PASS
+OOU,2,Normalised Importance Sum,True,PASS
+OOU,2,Inactive Importance,True,PASS
+OOU,2,Full Rank Range,True,PASS
+OOU,2,Active Rank Range,True,PASS
+OOU,2,Inactive Rank Exclusion,True,PASS
+OOU,2,Full Rank Sum,True,PASS
+OOU,2,Active Rank Sum,True,PASS
+OOU,3,Full Predictor Count,True,PASS
+OOU,3,Unique Predictors,True,PASS
+OOU,3,Predictor Ordering,True,PASS
+OOU,3,Active Predictor Set,True,PASS
+OOU,3,Inactive Predictor Set,True,PASS
+OOU,3,Finite Importance,True,PASS
+OOU,3,Non-negative Importance,True,PASS
+OOU,3,Positive Total Importance,True,PASS
+OOU,3,Finite Normalised Importance,True,PASS
+OOU,3,Normalised Importance Range,True,PASS
+OOU,3,Normalised Importance Sum,True,PASS
+OOU,3,Inactive Importance,True,PASS
+OOU,3,Full Rank Range,True,PASS
+OOU,3,Active Rank Range,True,PASS
+OOU,3,Inactive Rank Exclusion,True,PASS
+OOU,3,Full Rank Sum,True,PASS
+OOU,3,Active Rank Sum,True,PASS
+OOU,4,Full Predictor Count,True,PASS
+OOU,4,Unique Predictors,True,PASS
+OOU,4,Predictor Ordering,True,PASS
+OOU,4,Active Predictor Set,True,PASS
+OOU,4,Inactive Predictor Set,True,PASS
+OOU,4,Finite Importance,True,PASS
+OOU,4,Non-negative Importance,True,PASS
+OOU,4,Positive Total Importance,True,PASS
+OOU,4,Finite Normalised Importance,True,PASS
+OOU,4,Normalised Importance Range,True,PASS
+OOU,4,Normalised Importance Sum,True,PASS
+OOU,4,Inactive Importance,True,PASS
+OOU,4,Full Rank Range,True,PASS
+OOU,4,Active Rank Range,True,PASS
+OOU,4,Inactive Rank Exclusion,True,PASS
+OOU,4,Full Rank Sum,True,PASS
+OOU,4,Active Rank Sum,True,PASS
+OOU,5,Full Predictor Count,True,PASS
+OOU,5,Unique Predictors,True,PASS
+OOU,5,Predictor Ordering,True,PASS
+OOU,5,Active Predictor Set,True,PASS
+OOU,5,Inactive Predictor Set,True,PASS
+OOU,5,Finite Importance,True,PASS
+OOU,5,Non-negative Importance,True,PASS
+OOU,5,Positive Total Importance,True,PASS
+OOU,5,Finite Normalised Importance,True,PASS
+OOU,5,Normalised Importance Range,True,PASS
+OOU,5,Normalised Importance Sum,True,PASS
+OOU,5,Inactive Importance,True,PASS
+OOU,5,Full Rank Range,True,PASS
+OOU,5,Active Rank Range,True,PASS
+OOU,5,Inactive Rank Exclusion,True,PASS
+OOU,5,Full Rank Sum,True,PASS
+OOU,5,Active Rank Sum,True,PASS
+OOU,6,Full Predictor Count,True,PASS
+OOU,6,Unique Predictors,True,PASS
+OOU,6,Predictor Ordering,True,PASS
+OOU,6,Active Predictor Set,True,PASS
+OOU,6,Inactive Predictor Set,True,PASS
+OOU,6,Finite Importance,True,PASS
+OOU,6,Non-negative Importance,True,PASS
+OOU,6,Positive Total Importance,True,PASS
+OOU,6,Finite Normalised Importance,True,PASS
+OOU,6,Normalised Importance Range,True,PASS
+OOU,6,Normalised Importance Sum,True,PASS
+OOU,6,Inactive Importance,True,PASS
+OOU,6,Full Rank Range,True,PASS
+OOU,6,Active Rank Range,True,PASS
+OOU,6,Inactive Rank Exclusion,True,PASS
+OOU,6,Full Rank Sum,True,PASS
+OOU,6,Active Rank Sum,True,PASS
+OOU,7,Full Predictor Count,True,PASS
+OOU,7,Unique Predictors,True,PASS
+OOU,7,Predictor Ordering,True,PASS
+OOU,7,Active Predictor Set,True,PASS
+OOU,7,Inactive Predictor Set,True,PASS
+OOU,7,Finite Importance,True,PASS
+OOU,7,Non-negative Importance,True,PASS
+OOU,7,Positive Total Importance,True,PASS
+OOU,7,Finite Normalised Importance,True,PASS
+OOU,7,Normalised Importance Range,True,PASS
+OOU,7,Normalised Importance Sum,True,PASS
+OOU,7,Inactive Importance,True,PASS
+OOU,7,Full Rank Range,True,PASS
+OOU,7,Active Rank Range,True,PASS
+OOU,7,Inactive Rank Exclusion,True,PASS
+OOU,7,Full Rank Sum,True,PASS
+OOU,7,Active Rank Sum,True,PASS
+OOU,8,Full Predictor Count,True,PASS
+OOU,8,Unique Predictors,True,PASS
+OOU,8,Predictor Ordering,True,PASS
+OOU,8,Active Predictor Set,True,PASS
+OOU,8,Inactive Predictor Set,True,PASS
+OOU,8,Finite Importance,True,PASS
+OOU,8,Non-negative Importance,True,PASS
+OOU,8,Positive Total Importance,True,PASS
+OOU,8,Finite Normalised Importance,True,PASS
+OOU,8,Normalised Importance Range,True,PASS
+OOU,8,Normalised Importance Sum,True,PASS
+OOU,8,Inactive Importance,True,PASS
+OOU,8,Full Rank Range,True,PASS
+OOU,8,Active Rank Range,True,PASS
+OOU,8,Inactive Rank Exclusion,True,PASS
+OOU,8,Full Rank Sum,True,PASS
+OOU,8,Active Rank Sum,True,PASS
+OOU,9,Full Predictor Count,True,PASS
+OOU,9,Unique Predictors,True,PASS
+OOU,9,Predictor Ordering,True,PASS
+OOU,9,Active Predictor Set,True,PASS
+OOU,9,Inactive Predictor Set,True,PASS
+OOU,9,Finite Importance,True,PASS
+OOU,9,Non-negative Importance,True,PASS
+OOU,9,Positive Total Importance,True,PASS
+OOU,9,Finite Normalised Importance,True,PASS
+OOU,9,Normalised Importance Range,True,PASS
+OOU,9,Normalised Importance Sum,True,PASS
+OOU,9,Inactive Importance,True,PASS
+OOU,9,Full Rank Range,True,PASS
+OOU,9,Active Rank Range,True,PASS
+OOU,9,Inactive Rank Exclusion,True,PASS
+OOU,9,Full Rank Sum,True,PASS
+OOU,9,Active Rank Sum,True,PASS
+OOU,10,Full Predictor Count,True,PASS
+OOU,10,Unique Predictors,True,PASS
+OOU,10,Predictor Ordering,True,PASS
+OOU,10,Active Predictor Set,True,PASS
+OOU,10,Inactive Predictor Set,True,PASS
+OOU,10,Finite Importance,True,PASS
+OOU,10,Non-negative Importance,True,PASS
+OOU,10,Positive Total Importance,True,PASS
+OOU,10,Finite Normalised Importance,True,PASS
+OOU,10,Normalised Importance Range,True,PASS
+OOU,10,Normalised Importance Sum,True,PASS
+OOU,10,Inactive Importance,True,PASS
+OOU,10,Full Rank Range,True,PASS
+OOU,10,Active Rank Range,True,PASS
+OOU,10,Inactive Rank Exclusion,True,PASS
+OOU,10,Full Rank Sum,True,PASS
+OOU,10,Active Rank Sum,True,PASS
+OOU,11,Full Predictor Count,True,PASS
+OOU,11,Unique Predictors,True,PASS
+OOU,11,Predictor Ordering,True,PASS
+OOU,11,Active Predictor Set,True,PASS
+OOU,11,Inactive Predictor Set,True,PASS
+OOU,11,Finite Importance,True,PASS
+OOU,11,Non-negative Importance,True,PASS
+OOU,11,Positive Total Importance,True,PASS
+OOU,11,Finite Normalised Importance,True,PASS
+OOU,11,Normalised Importance Range,True,PASS
+OOU,11,Normalised Importance Sum,True,PASS
+OOU,11,Inactive Importance,True,PASS
+OOU,11,Full Rank Range,True,PASS
+OOU,11,Active Rank Range,True,PASS
+OOU,11,Inactive Rank Exclusion,True,PASS
+OOU,11,Full Rank Sum,True,PASS
+OOU,11,Active Rank Sum,True,PASS
+OOU,12,Full Predictor Count,True,PASS
+OOU,12,Unique Predictors,True,PASS
+OOU,12,Predictor Ordering,True,PASS
+OOU,12,Active Predictor Set,True,PASS
+OOU,12,Inactive Predictor Set,True,PASS
+OOU,12,Finite Importance,True,PASS
+OOU,12,Non-negative Importance,True,PASS
+OOU,12,Positive Total Importance,True,PASS
+OOU,12,Finite Normalised Importance,True,PASS
+OOU,12,Normalised Importance Range,True,PASS
+OOU,12,Normalised Importance Sum,True,PASS
+OOU,12,Inactive Importance,True,PASS
+OOU,12,Full Rank Range,True,PASS
+OOU,12,Active Rank Range,True,PASS
+OOU,12,Inactive Rank Exclusion,True,PASS
+OOU,12,Full Rank Sum,True,PASS
+OOU,12,Active Rank Sum,True,PASS
+OOU,13,Full Predictor Count,True,PASS
+OOU,13,Unique Predictors,True,PASS
+OOU,13,Predictor Ordering,True,PASS
+OOU,13,Active Predictor Set,True,PASS
+OOU,13,Inactive Predictor Set,True,PASS
+OOU,13,Finite Importance,True,PASS
+OOU,13,Non-negative Importance,True,PASS
+OOU,13,Positive Total Importance,True,PASS
+OOU,13,Finite Normalised Importance,True,PASS
+OOU,13,Normalised Importance Range,True,PASS
+OOU,13,Normalised Importance Sum,True,PASS
+OOU,13,Inactive Importance,True,PASS
+OOU,13,Full Rank Range,True,PASS
+OOU,13,Active Rank Range,True,PASS
+OOU,13,Inactive Rank Exclusion,True,PASS
+OOU,13,Full Rank Sum,True,PASS
+OOU,13,Active Rank Sum,True,PASS
+OOU,14,Full Predictor Count,True,PASS
+OOU,14,Unique Predictors,True,PASS
+OOU,14,Predictor Ordering,True,PASS
+OOU,14,Active Predictor Set,True,PASS
+OOU,14,Inactive Predictor Set,True,PASS
+OOU,14,Finite Importance,True,PASS
+OOU,14,Non-negative Importance,True,PASS
+OOU,14,Positive Total Importance,True,PASS
+OOU,14,Finite Normalised Importance,True,PASS
+OOU,14,Normalised Importance Range,True,PASS
+OOU,14,Normalised Importance Sum,True,PASS
+OOU,14,Inactive Importance,True,PASS
+OOU,14,Full Rank Range,True,PASS
+OOU,14,Active Rank Range,True,PASS
+OOU,14,Inactive Rank Exclusion,True,PASS
+OOU,14,Full Rank Sum,True,PASS
+OOU,14,Active Rank Sum,True,PASS
+OOU,15,Full Predictor Count,True,PASS
+OOU,15,Unique Predictors,True,PASS
+OOU,15,Predictor Ordering,True,PASS
+OOU,15,Active Predictor Set,True,PASS
+OOU,15,Inactive Predictor Set,True,PASS
+OOU,15,Finite Importance,True,PASS
+OOU,15,Non-negative Importance,True,PASS
+OOU,15,Positive Total Importance,True,PASS
+OOU,15,Finite Normalised Importance,True,PASS
+OOU,15,Normalised Importance Range,True,PASS
+OOU,15,Normalised Importance Sum,True,PASS
+OOU,15,Inactive Importance,True,PASS
+OOU,15,Full Rank Range,True,PASS
+OOU,15,Active Rank Range,True,PASS
+OOU,15,Inactive Rank Exclusion,True,PASS
+OOU,15,Full Rank Sum,True,PASS
+OOU,15,Active Rank Sum,True,PASS
+OOU,16,Full Predictor Count,True,PASS
+OOU,16,Unique Predictors,True,PASS
+OOU,16,Predictor Ordering,True,PASS
+OOU,16,Active Predictor Set,True,PASS
+OOU,16,Inactive Predictor Set,True,PASS
+OOU,16,Finite Importance,True,PASS
+OOU,16,Non-negative Importance,True,PASS
+OOU,16,Positive Total Importance,True,PASS
+OOU,16,Finite Normalised Importance,True,PASS
+OOU,16,Normalised Importance Range,True,PASS
+OOU,16,Normalised Importance Sum,True,PASS
+OOU,16,Inactive Importance,True,PASS
+OOU,16,Full Rank Range,True,PASS
+OOU,16,Active Rank Range,True,PASS
+OOU,16,Inactive Rank Exclusion,True,PASS
+OOU,16,Full Rank Sum,True,PASS
+OOU,16,Active Rank Sum,True,PASS
+OOU,17,Full Predictor Count,True,PASS
+OOU,17,Unique Predictors,True,PASS
+OOU,17,Predictor Ordering,True,PASS
+OOU,17,Active Predictor Set,True,PASS
+OOU,17,Inactive Predictor Set,True,PASS
+OOU,17,Finite Importance,True,PASS
+OOU,17,Non-negative Importance,True,PASS
+OOU,17,Positive Total Importance,True,PASS
+OOU,17,Finite Normalised Importance,True,PASS
+OOU,17,Normalised Importance Range,True,PASS
+OOU,17,Normalised Importance Sum,True,PASS
+OOU,17,Inactive Importance,True,PASS
+OOU,17,Full Rank Range,True,PASS
+OOU,17,Active Rank Range,True,PASS
+OOU,17,Inactive Rank Exclusion,True,PASS
+OOU,17,Full Rank Sum,True,PASS
+OOU,17,Active Rank Sum,True,PASS
+OOU,18,Full Predictor Count,True,PASS
+OOU,18,Unique Predictors,True,PASS
+OOU,18,Predictor Ordering,True,PASS
+OOU,18,Active Predictor Set,True,PASS
+OOU,18,Inactive Predictor Set,True,PASS
+OOU,18,Finite Importance,True,PASS
+OOU,18,Non-negative Importance,True,PASS
+OOU,18,Positive Total Importance,True,PASS
+OOU,18,Finite Normalised Importance,True,PASS
+OOU,18,Normalised Importance Range,True,PASS
+OOU,18,Normalised Importance Sum,True,PASS
+OOU,18,Inactive Importance,True,PASS
+OOU,18,Full Rank Range,True,PASS
+OOU,18,Active Rank Range,True,PASS
+OOU,18,Inactive Rank Exclusion,True,PASS
+OOU,18,Full Rank Sum,True,PASS
+OOU,18,Active Rank Sum,True,PASS
+OOU,19,Full Predictor Count,True,PASS
+OOU,19,Unique Predictors,True,PASS
+OOU,19,Predictor Ordering,True,PASS
+OOU,19,Active Predictor Set,True,PASS
+OOU,19,Inactive Predictor Set,True,PASS
+OOU,19,Finite Importance,True,PASS
+OOU,19,Non-negative Importance,True,PASS
+OOU,19,Positive Total Importance,True,PASS
+OOU,19,Finite Normalised Importance,True,PASS
+OOU,19,Normalised Importance Range,True,PASS
+OOU,19,Normalised Importance Sum,True,PASS
+OOU,19,Inactive Importance,True,PASS
+OOU,19,Full Rank Range,True,PASS
+OOU,19,Active Rank Range,True,PASS
+OOU,19,Inactive Rank Exclusion,True,PASS
+OOU,19,Full Rank Sum,True,PASS
+OOU,19,Active Rank Sum,True,PASS
+OOU,20,Full Predictor Count,True,PASS
+OOU,20,Unique Predictors,True,PASS
+OOU,20,Predictor Ordering,True,PASS
+OOU,20,Active Predictor Set,True,PASS
+OOU,20,Inactive Predictor Set,True,PASS
+OOU,20,Finite Importance,True,PASS
+OOU,20,Non-negative Importance,True,PASS
+OOU,20,Positive Total Importance,True,PASS
+OOU,20,Finite Normalised Importance,True,PASS
+OOU,20,Normalised Importance Range,True,PASS
+OOU,20,Normalised Importance Sum,True,PASS
+OOU,20,Inactive Importance,True,PASS
+OOU,20,Full Rank Range,True,PASS
+OOU,20,Active Rank Range,True,PASS
+OOU,20,Inactive Rank Exclusion,True,PASS
+OOU,20,Full Rank Sum,True,PASS
+OOU,20,Active Rank Sum,True,PASS

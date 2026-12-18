@@ -1,0 +1,4 @@
+Population,Population Size,Sample Size,Unique Identifiers,Defaults,Non-defaults,Default (%),Sampling With Replacement
+OOS,263513,100,100,1,99,1.0,False
+OOT,420137,100,100,1,99,1.0,False
+OOU,526521,100,100,4,96,4.0,False

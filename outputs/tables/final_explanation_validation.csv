@@ -1,0 +1,16 @@
+Validation Check,Passed,Status
+Expected Explanation Samples,True,PASS
+Expected Explanation Evaluations,True,PASS
+Expected Global Importance Records,True,PASS
+Expected Cross-Population Stability Records,True,PASS
+Expected Within-Reference Stability Records,True,PASS
+Sampling Validation,True,PASS
+Repeated SHAP Validation,True,PASS
+Global Importance Validation,True,PASS
+Cross-Population Stability Validation,True,PASS
+Within-Reference Stability Validation,True,PASS
+Analytical Transformation Verification,True,PASS
+Reference-Relative Invariance,True,PASS
+Integrated Results Complete,True,PASS
+Artefact Validation,True,PASS
+Metadata Validation,True,PASS

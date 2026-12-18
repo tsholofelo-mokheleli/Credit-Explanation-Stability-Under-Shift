@@ -1,0 +1,7 @@
+Population,Predictor Space,Repetitions,Predictors,Mean_Unique_Importance_Values,Mean_Exact_Zero_Predictors,Mean_Tied_Predictors,Mean_Tied_Predictors_Percentage,Mean_Largest_Tie_Group,Mean_Tied_Predictor_Pairs_Percentage
+OOS,Full,20,1466,522.0,945.0,945.0,64.46111869031378,945.0,41.53672084891208
+OOS,Active,20,521,521.0,0.0,0.0,0.0,0.0,0.0
+OOT,Full,20,1466,522.0,945.0,945.0,64.46111869031378,945.0,41.53672084891208
+OOT,Active,20,521,521.0,0.0,0.0,0.0,0.0,0.0
+OOU,Full,20,1466,522.0,945.0,945.0,64.46111869031378,945.0,41.53672084891208
+OOU,Active,20,521,521.0,0.0,0.0,0.0,0.0,0.0

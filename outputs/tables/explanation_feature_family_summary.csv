@@ -1,0 +1,7 @@
+Feature Family,Full_Predictors,Active_Predictors,Total_Splits,Inactive_Predictors,Active (%)
+Borrower,6,4,894,2,66.66666666666666
+Loan,10,9,1090,1,90.0
+Property,12,7,128,5,58.333333333333336
+Origination Channel,4,3,47,1,75.0
+Geography,1385,476,2034,909,34.368231046931406
+Seller,49,22,307,27,44.89795918367347

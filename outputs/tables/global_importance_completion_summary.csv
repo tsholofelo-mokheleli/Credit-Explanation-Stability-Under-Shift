@@ -1,0 +1,16 @@
+Attribute,Value
+Evaluation Populations,3
+Explanation Samples,60
+Observation-Level SHAP Evaluations,150000
+Feature-Level SHAP Contributions,219900000
+Global Importance Records,87960
+Active Importance Records,31260
+Inactive Importance Records,56700
+Population-Level Importance Records,4398
+Repeated SHAP Validation Checks,660
+Importance Validation Checks,1020
+Ranking Tie Diagnostics,120
+Numerical SHAP Validation,PASS
+Global Importance Validation,PASS
+Saved Importance Verification,PASS
+Total Processing Time (Minutes),11.1168

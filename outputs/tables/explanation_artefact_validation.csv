@@ -1,0 +1,31 @@
+Artefact,Type,Validation,Passed,Details,Status
+population_shap_importance.csv,CSV,Content,True,Content verified,PASS
+importance_tie_diagnostics.csv,CSV,Content,True,Content verified,PASS
+importance_convergence.csv,CSV,Content,True,Content verified,PASS
+cross_population_stability.csv,CSV,Content,True,Content verified,PASS
+cross_population_stability_summary.csv,CSV,Content,True,Content verified,PASS
+aggregate_cross_population_stability.csv,CSV,Content,True,Content verified,PASS
+within_reference_stability.csv,CSV,Content,True,Content verified,PASS
+within_reference_stability_summary.csv,CSV,Content,True,Content verified,PASS
+reference_stability_comparison.csv,CSV,Content,True,Content verified,PASS
+correlation_inflation_summary.csv,CSV,Content,True,Content verified,PASS
+analytical_correlation_summary.csv,CSV,Content,True,Content verified,PASS
+reference_invariance.csv,CSV,Content,True,Content verified,PASS
+integrated_stability_results.csv,CSV,Content,True,Content verified,PASS
+explanation_deterioration.csv,CSV,Content,True,Content verified,PASS
+deterioration_order_summary.csv,CSV,Content,True,Content verified,PASS
+global_importance_sample_summary.csv,CSV,Content,True,Content verified,PASS
+top_k_agreement_summary.csv,CSV,Content,True,Content verified,PASS
+explanation_sample_membership.parquet,Parquet,Exact content,True,Exact content verified,PASS
+global_shap_importance.parquet,Parquet,Exact content,True,Exact content verified,PASS
+explanation_sample_prevalence.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+explanation_sample_overlap.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+shap_rank_convergence.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+shap_importance_convergence.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+global_shap_importance_comparison.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+normalised_shap_importance_comparison.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+shap_importance_concentration.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+rank_stability_distributions.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+analytical_correlation_transformation.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+top_k_stability_distributions.pdf,PDF,Existence and PDF signature,True,File verified,PASS
+explanation_stability_predictive_deterioration.pdf,PDF,Existence and PDF signature,True,File verified,PASS

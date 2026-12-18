@@ -1,0 +1,19 @@
+Parameter,Value
+Explanation Model,LightGBM
+Explanation Method,Native LightGBM TreeSHAP
+Output Scale,Raw Margin
+Global Importance Method,Mean Absolute SHAP
+Normalised Importance,True
+Rank Tie Method,average
+Ranking Direction,Descending
+Top-k Tie-breaking,Feature Name Ascending
+Full Predictors,1466
+Active Predictors,521
+Inactive Predictors,945
+Sample Size,2500
+Repetitions,20
+Expected Importance Vectors,60
+Expected Full Importance Records,87960
+Expected Active Importance Records,31260
+Expected Inactive Importance Records,56700
+Zero Importance Tolerance,1e-12

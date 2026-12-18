@@ -37,3 +37,7 @@ Thumbs.db
 # Observation-level prediction artefacts
 outputs/predictions/*
 !outputs/predictions/.gitkeep
+
+# Intermediate explanation artefacts
+outputs/explanations/*
+!outputs/explanations/.gitkeep

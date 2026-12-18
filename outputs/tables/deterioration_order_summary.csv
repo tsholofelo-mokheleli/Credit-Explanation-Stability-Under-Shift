@@ -1,0 +1,6 @@
+Metric,OOT Stability Reduction,OOU Stability Reduction,Predictive Deterioration Order,Explanation Deterioration Order,Ordering Agreement
+Spearman Correlation,0.006641486830873289,0.004356444887796296,OOU > OOT,OOT > OOU,Inconsistent
+Kendall Tau-b,0.022792057472782568,0.016138949544242887,OOU > OOT,OOT > OOU,Inconsistent
+Top-5 Overlap,-0.0,-0.0,OOU > OOT,Equal,No differentiation
+Top-10 Overlap,-0.0002500000000000835,0.07624999999999982,OOU > OOT,OOU > OOT,Consistent
+Top-20 Overlap,0.04000000000000026,0.029625000000000123,OOU > OOT,OOT > OOU,Inconsistent

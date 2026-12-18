@@ -1,0 +1,99 @@
+{
+    "explanation_model": "LightGBM",
+    "model_file": "lightgbm_frozen.joblib",
+    "implementation": "Native LightGBM TreeSHAP",
+    "output_scale": "Raw Margin",
+    "feature_dependence_convention": "Tree Path Dependent",
+    "reference_population": "OOS",
+    "evaluation_populations": [
+        "OOS",
+        "OOT",
+        "OOU"
+    ],
+    "comparison_populations": [
+        "OOT",
+        "OOU"
+    ],
+    "global_importance_method": "Mean Absolute SHAP",
+    "normalised_importance_calculated": true,
+    "normalisation_method": "Mean absolute SHAP divided by total mean absolute SHAP",
+    "rank_configuration": {
+        "direction": "Descending",
+        "tie_method": "average",
+        "top_k_tie_breaking": "Feature Name Ascending",
+        "importance_rounding_before_ranking": false
+    },
+    "predictor_configuration": {
+        "full_predictor_count": 1466,
+        "active_predictor_count": 521,
+        "inactive_predictor_count": 945,
+        "activity_definition": "Split Count > 0",
+        "fixed_active_predictor_space": true,
+        "sample_specific_feature_exclusion": false
+    },
+    "sampling_configuration": {
+        "sample_size": 2500,
+        "repetitions_per_population": 20,
+        "total_samples": 60,
+        "sample_membership_file": "explanation_sample_membership.parquet",
+        "samples_redrawn": false
+    },
+    "importance_records": {
+        "full": 87960,
+        "active": 31260,
+        "inactive": 56700,
+        "population_level": 4398
+    },
+    "zero_importance_diagnostics": {
+        "exact_zero_reported": true,
+        "near_zero_tolerance": 1e-12,
+        "near_zero_values_modified": false
+    },
+    "convergence_configuration": {
+        "predictor_space": "Active",
+        "cumulative_repetitions": [
+            1,
+            2,
+            5,
+            10,
+            15,
+            20
+        ],
+        "reference_repetitions": 20,
+        "internal_reference": true,
+        "formal_population_convergence_test": false
+    },
+    "importance_concentration_top_k": [
+        5,
+        10,
+        20
+    ],
+    "population_summary_quantiles": [
+        0.025,
+        0.975
+    ],
+    "population_summary_quantile_interpretation": "Descriptive empirical repetition-level quantiles",
+    "validation": {
+        "repeated_shap_checks_passed": true,
+        "repeated_shap_validation_checks": 660,
+        "importance_checks_passed": true,
+        "importance_validation_checks": 1020,
+        "saved_importance_verified": true
+    },
+    "global_importance_file": "global_shap_importance.parquet",
+    "global_importance_directory": "outputs/explanations",
+    "observation_level_contributions_retained": false,
+    "model_retraining": false,
+    "prediction_calibration": false,
+    "total_processing_time_seconds": 667.0064748000004,
+    "software_versions": {
+        "Python": "3.12.10",
+        "pandas": "3.0.6",
+        "NumPy": "2.5.3",
+        "SciPy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "LightGBM": "4.7.0",
+        "PyArrow": "25.0.1",
+        "Joblib": "1.6.0"
+    }
+}

@@ -1,0 +1,20 @@
+Parameter,Value
+Explanation Model,LightGBM
+Explanation Method,Native LightGBM TreeSHAP
+Output Scale,Raw Margin
+Feature Dependence Convention,Tree Path Dependent
+External Background Dataset,False
+Boosting Iterations,150
+Sigmoid Parameter,1.0
+Full Predictors,1466
+Active Predictors,521
+Inactive Predictors,945
+Expected Contribution Columns,1467
+Validation Sample Size,100
+Validation Random State,43
+Additivity Absolute Tolerance,1e-08
+Additivity Relative Tolerance,1e-08
+Prediction Absolute Tolerance,1e-10
+Prediction Relative Tolerance,1e-10
+Base Value Absolute Tolerance,1e-10
+Inactive Contribution Absolute Tolerance,1e-12

@@ -1,0 +1,9 @@
+Validation Check,Passed,Status
+LightGBM Classifier,True,PASS
+Fitted Booster Available,True,PASS
+No Preprocessing Steps,True,PASS
+Binary Classification,True,PASS
+Predictor Count Match,True,PASS
+Predictor Order Match,True,PASS
+Boosting Iterations Match,True,PASS
+Tree Count Match,True,PASS

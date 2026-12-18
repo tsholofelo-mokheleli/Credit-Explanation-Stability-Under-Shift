@@ -1,0 +1,10 @@
+Comparison Population,Metric,Comparisons,Mean_Overlap,Perfect_Agreement_Percentage,Imperfect_Agreement_Percentage
+OOS,Top-5 Overlap,190,1.0,100.0,0.0
+OOT,Top-5 Overlap,400,1.0,100.0,0.0
+OOU,Top-5 Overlap,400,1.0,100.0,0.0
+OOS,Top-10 Overlap,190,0.99,90.0,10.0
+OOT,Top-10 Overlap,400,0.9902500000000001,90.25,9.75
+OOU,Top-10 Overlap,400,0.91375,13.750000000000002,86.25
+OOS,Top-20 Overlap,190,0.9950000000000001,90.0,10.0
+OOT,Top-20 Overlap,400,0.955,14.249999999999998,85.75
+OOU,Top-20 Overlap,400,0.965375,33.25,66.75

@@ -1,0 +1,23 @@
+Component,Value
+Notebook,04_SHAP_Stability
+Status,Completed
+Explanation Model,LightGBM
+Evaluation Populations,3
+Evaluation Population Observations,1210171
+Full Predictors,1466
+Active Predictors,521
+Inactive Predictors,945
+Explanation Sample Size,2500
+Repetitions per Population,20
+Total Explanation Samples,60
+Total Explanation Evaluations,150000
+Unique Explained Observations,140706
+Global Importance Records,87960
+Cross-Population Sample Pairs,800
+Within-Reference Sample Pairs,190
+Total Stability Records,1980
+Analytically Verified Correlations,1980
+Validated Artefacts,30
+Final Validation Checks,15
+Failed Validation Checks,0
+Model Retraining,No

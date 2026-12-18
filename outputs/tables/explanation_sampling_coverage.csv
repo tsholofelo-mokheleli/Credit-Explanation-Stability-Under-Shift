@@ -1,0 +1,4 @@
+Population,Population Size,Total Sampled Observations,Unique Sampled Observations,Repeated Selections,Unique Population Coverage (%),Expected Unique Observations,Expected Population Coverage (%),Observations Selected Multiple Times,Maximum Selection Frequency
+OOS,263513,50000,45709,4291,17.346013289666924,45740.06436770095,17.35780184192087,4047,4
+OOT,420137,50000,47213,2787,11.237524902591298,47271.94893620096,11.251555786850709,2693,4
+OOU,526521,50000,47784,2216,9.075421493159817,47807.605246655046,9.079904742005551,2134,4

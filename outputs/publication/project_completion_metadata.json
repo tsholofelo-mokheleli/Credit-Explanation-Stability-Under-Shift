@@ -1,0 +1,41 @@
+{
+    "project": "Credit Explanation Stability Under Shift",
+    "project_status": "Experimental Workflow Completed",
+    "version": "1.0.0",
+    "notebooks": {
+        "01_Data_Audit.ipynb": "Completed",
+        "02_Model_Development.ipynb": "Completed",
+        "03_Performance_and_Drift.ipynb": "Completed",
+        "04_SHAP_Stability.ipynb": "Completed",
+        "05_Results_and_Figures.ipynb": "Completed"
+    },
+    "publication_outputs": {
+        "principal_tables": 3,
+        "principal_figures": 3,
+        "research_question_synthesis": true,
+        "validated_artefacts": 13,
+        "failed_artefacts": 0,
+        "table_formats": [
+            "CSV",
+            "LaTeX"
+        ],
+        "figure_formats": [
+            "PDF",
+            "PNG"
+        ],
+        "figure_palette": "cividis",
+        "raster_resolution_dpi": 600
+    },
+    "additional_experimentation": {
+        "model_retraining": false,
+        "bootstrap_recalculation": false,
+        "shap_recalculation": false
+    },
+    "publication_readiness": {
+        "numerical_artefacts_validated": true,
+        "figure_visual_inspection": "Pending confirmation",
+        "latex_template_compilation": "Pending confirmation",
+        "dataset_provenance_verification": "Pending confirmation",
+        "analytical_novelty_verification": "Pending confirmation"
+    }
+}

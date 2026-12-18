@@ -1,0 +1,8 @@
+﻿Research Question,Evidence,Finding,Supporting Artefacts
+RQ1,Predictive deterioration,AUROC declined across all three fixed classifiers in OOT and OOU relative to OOS.,Table 1; Figure 1
+RQ1,Marginal distribution shift,Aggregate active-predictor PSI did not consistently reflect the ordering of predictive deterioration.,Table 2
+RQ2,Active-space explanation stability,Strong global SHAP ranking agreement persisted after excluding structurally inactive predictors.,Table 3; Figure 2
+RQ2,Within-reference variability,Cross-population rank correlations were lower than within-reference rank correlations.,Figure 2; reference_stability_comparison.csv
+RQ2,Metric-dependent correspondence,Explanation stability reductions did not consistently reproduce the ordering of predictive deterioration.,deterioration_order_summary.csv
+RQ2,Analytical correlation transformation,Common inactive predictors compressed ranking disagreement through exact positive affine transformations under the specified conditions.,Figure 3; analytical_correlation_summary.csv
+RQ2,Reference-relative invariance,The analytical transformations preserved reference-relative ordering and empirical threshold classification under the specified conditions.,reference_invariance.csv

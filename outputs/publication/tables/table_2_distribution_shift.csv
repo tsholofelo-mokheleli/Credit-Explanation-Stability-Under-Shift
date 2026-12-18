@@ -1,0 +1,5 @@
+﻿Population,Default (%),Prevalence Ratio,Predictor Space,Predictors,Mean PSI,Median PSI,Maximum PSI,PSI ≥ 0.10 (n)
+OOT,1.3674,1.1752,Full,1466,0.014968,2.2e-05,16.252281,8
+OOT,1.3674,1.1752,Active,521,0.008797,6.3e-05,3.036469,5
+OOU,4.9499,4.2542,Full,1466,0.012957,1.7e-05,14.493525,10
+OOU,4.9499,4.2542,Active,521,0.005212,3.7e-05,0.587037,6
